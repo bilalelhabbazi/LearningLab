@@ -1,0 +1,3077 @@
+[
+ {
+  "pid": "PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab",
+  "title": "Algèbre linéaire",
+  "category": "Mathématiques",
+  "level": "Intermédiaire",
+  "author": "3Blue1Brown",
+  "lang": "EN",
+  "videos": [
+   [
+    "fNk_zzaMoSs",
+    "Les vecteurs | Chapitre 1, Essence de l'algèbre linéaire",
+    592
+   ],
+   [
+    "k7RM-ot2NWY",
+    "Combinaisons linéaires, espaces engendrés et vecteurs de base | Ch. 2, Essence de l'algèbre linéaire",
+    599
+   ],
+   [
+    "kYB8IZa5AuE",
+    "Transformations linéaires et matrices | Chapitre 3, Essence de l'algèbre linéaire",
+    659
+   ],
+   [
+    "XkY2DOUCWMU",
+    "La multiplication matricielle comme une composition | Chapitre 4, Essence de l'algèbre linéaire",
+    604
+   ],
+   [
+    "rHLEWRxRGiM",
+    "Transformations linéaires en 3 dimensions | Chapitre 5, Essence de l'algèbre linéaire",
+    286
+   ],
+   [
+    "Ip3X9LOh2dk",
+    "Le déterminant | Chapitre 6, Essence de l'algèbre linéaire",
+    603
+   ],
+   [
+    "uQhTuRlWMxw",
+    "Matrices inverses, espace colonne et noyau | Chapitre 7, Essence de l'algèbre linéaire",
+    729
+   ],
+   [
+    "v8VSDg_WQlA",
+    "Matrices non carrées: des transformations entre dimensions | Chapitre 8, Essence d'algèbre linéaire",
+    267
+   ],
+   [
+    "LyGKycYT2v0",
+    "Produits scalaires et dualité | Chapitre 9, Essence de l'algèbre linéaire",
+    852
+   ],
+   [
+    "eu6i7WJeinw",
+    "Produits vectoriels | Chapitre 10, Essence de l'algèbre linéaire",
+    534
+   ],
+   [
+    "BaM7OCEm3G0",
+    "Produits vectoriels à la lumière des transformations linéaires | Ch 11 Essence de l’algèbre linéaire",
+    790
+   ],
+   [
+    "jBsC34PxzoM",
+    "La méthode de Cramer, expliquée géométriquement | Chapitre 12, Essence de l'algèbre linéaire",
+    732
+   ],
+   [
+    "P2LTAUO1TdA",
+    "Changement de base | Chapitre 13, Essence de l'algèbre linéaire",
+    771
+   ],
+   [
+    "PFDu9oVAE-g",
+    "Eigenvectors and eigenvalues | Chapter 14, Essence of linear algebra",
+    1036
+   ],
+   [
+    "e50Bj7jn9IQ",
+    "Une astuce pour calculer rapidement les valeurs propres | Chapitre 15, Essence de l'algèbre linéaire",
+    793
+   ],
+   [
+    "TgKwz5Ikpc8",
+    "Abstract vector spaces | Chapter 16, Essence of linear algebra",
+    1006
+   ]
+  ]
+ },
+ {
+  "pid": "PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr",
+  "title": "Calcul différentiel et intégral",
+  "category": "Mathématiques",
+  "level": "Intermédiaire",
+  "author": "3Blue1Brown",
+  "lang": "EN",
+  "videos": [
+   [
+    "WUvTyaaNkzM",
+    "L'essence de l'analyse",
+    1025
+   ],
+   [
+    "9vKqVkMQHKk",
+    "Le paradoxe de la dérivée | Chapitre 2, Essence de l'analyse",
+    1010
+   ],
+   [
+    "S0_qX4VJhMQ",
+    "Formules de dérivées avec de la géométrie | Chapitre 3, Essence de l'analyse",
+    1054
+   ],
+   [
+    "YG15m2VwSjA",
+    "Visualiser la dérivation des fonctions composées et la règle du produit | Ch 4, Essence de l'analyse",
+    956
+   ],
+   [
+    "m2MIpDrF7Es",
+    "Qu'y a-t-il de si spécial avec e, le nombre d'Euler ? | Chapitre 5, Essence de l'analyse",
+    830
+   ],
+   [
+    "qb40J4N1fa4",
+    "Différenciation implicite, qu'est ce qui se passe par ici ? | Chapitre 6, Essence de l'analyse",
+    934
+   ],
+   [
+    "kfF40MiS7zA",
+    "Limites, règle de L'Hôpital et définitions ε‑δ | Chapitre 7, Essence de l'analyse",
+    1107
+   ],
+   [
+    "rfG8ce4nNh0",
+    "Intégration et théorème fondamental de l'analyse | Chapitre 8, Essence de l'analyse",
+    1246
+   ],
+   [
+    "FnJqaIESC2s",
+    "C'est quoi le rapport entre l'aire et la pente ? | Chapitre 9, Essence de l'analyse",
+    759
+   ],
+   [
+    "BLkz5LGWihw",
+    "Dérivés d'ordre supérieur | Chapitre 10, Essence de l'analyse",
+    339
+   ],
+   [
+    "3d6DsjIBzJ4",
+    "Les séries de Taylor | Chapitre 11, Essence de l'analyse",
+    1340
+   ],
+   [
+    "CfW845LNObM",
+    "L'autre façon de visualiser les dérivées | Chapitre 12, Essence de l'analyse",
+    866
+   ]
+  ]
+ },
+ {
+  "pid": "PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi",
+  "title": "Comprendre les réseaux de neurones",
+  "category": "Deep learning",
+  "level": "Intermédiaire",
+  "author": "3Blue1Brown",
+  "lang": "EN",
+  "videos": [
+   [
+    "aircAruvnKk",
+    "Mais, c'est quoi un réseau de neurones ? | Chapitre 1, Apprentissage profond",
+    1120
+   ],
+   [
+    "IHZwWFHWa-w",
+    "Descente de gradient, comment les réseaux de neurones apprennent | Chapitre 2, Apprentissage profond",
+    1233
+   ],
+   [
+    "Ilg3gGewQ5U",
+    "Que fait réellement la rétropropagation ? | Chapitre 3, Apprentissage profond",
+    767
+   ],
+   [
+    "tIeHLnjs5U8",
+    "Les calculs derrière la rétropropagation | Chapitre 4, Apprentissage profond",
+    618
+   ],
+   [
+    "LPZh9BOjkQs",
+    "Les modèles de langage en bref",
+    478
+   ],
+   [
+    "wjZofJX0v4M",
+    "Mais c'est quoi, un GPT ?  Introduction visuelle aux Transformers | Deep learning, chapitre 5",
+    1634
+   ],
+   [
+    "eMlx5fFNoYc",
+    "L'attention dans les transformers, expliquée visuellement | Chapitre 6, Apprentissage profond",
+    1570
+   ],
+   [
+    "9-Jl0dxWQs8",
+    "Comment les LLM stockent-ils les faits ? Chapitre 7, Apprentissage profond",
+    1363
+   ],
+   [
+    "GlYgs6v2YfU",
+    "Cross-entropy: Compression ratios as loss functions | Compression is Intelligence, part 2",
+    2031
+   ],
+   [
+    "iv-5mZ_9CPY",
+    "Les images/vidéos avec l'IA: comment ça marche ? | Vidéo \"guest\" par @WelchLabsVideo",
+    2240
+   ]
+  ]
+ },
+ {
+  "pid": "PLWKjhJtqVAbm5dir5TLEy2aZQMG7cHEZp",
+  "title": "PyTorch et descente de gradient",
+  "category": "Deep learning",
+  "level": "Avancé",
+  "author": "freeCodeCamp.org",
+  "lang": "EN",
+  "videos": [
+   [
+    "5ioMqzMRFgM",
+    "Les bases de PyTorch et la descente de gradient | Deep Learning avec PyTorch : de zéro aux GAN | ...",
+    6555
+   ],
+   [
+    "uuuzvOEC0zw",
+    "PyTorch Images and Logistic Regression | Deep Learning with PyTorch: Zero to GANs | Part 2 of 6",
+    7665
+   ],
+   [
+    "Qn5DDQn0fx0",
+    "Entraîner des réseaux de neurones profonds sur GPU | Deep Learning avec PyTorch : Zero to GANs | ...",
+    6630
+   ],
+   [
+    "d9QHNkD_Pos",
+    "Image Classification with Convolutional Neural Networks | Deep Learning with PyTorch: Zero to GANs |",
+    7445
+   ]
+  ]
+ },
+ {
+  "pid": "PLWKjhJtqVAbkmRvnFmOd4KhDdlK1oIq23",
+  "title": "Premiers programmes en Python",
+  "category": "Python",
+  "level": "Débutant",
+  "author": "freeCodeCamp.org",
+  "lang": "EN",
+  "videos": [
+   [
+    "z2k9Jh3jDVU",
+    "Intro to Python Livestream - Python Basics with Sam",
+    7157
+   ],
+   [
+    "4UuMrebbwIo",
+    "Python For Loops, Functions, and Random - Python Basics with Sam",
+    7130
+   ],
+   [
+    "DhdOKh5Issw",
+    "Nombres premiers, tables de multiplication et plus encore - Les bases de Python avec Sam",
+    7186
+   ],
+   [
+    "hoP7_DkrmiA",
+    "Find Longest Substring / Guessing Game - Python Basics with Sam",
+    7136
+   ],
+   [
+    "2T8BFVPhYPs",
+    "Ligne de commande et récursivité en Python - Les bases de Python avec Sam",
+    5645
+   ],
+   [
+    "VckRJ6v1yWU",
+    "Portée et décorateurs - Les bases de Python avec Sam",
+    6354
+   ],
+   [
+    "xapvhkhlPNI",
+    "Créer une liste de courses pour la ligne de commande - Notions de base de Python avec Sam",
+    3991
+   ],
+   [
+    "UzDuMsnTIGQ",
+    "Generators and Classes - Python Basics with Sam",
+    4713
+   ],
+   [
+    "1vMtftJf7tQ",
+    "Jeu de société, listes et plus encore - Les bases de Python avec Sam",
+    5025
+   ],
+   [
+    "kZNIHeCaZiM",
+    "Nuggets de poulet et itertools - Les bases de Python avec Sam",
+    3587
+   ],
+   [
+    "PkLwJicRI8s",
+    "Calculatrice Tkinter - Bases de Python avec Sam",
+    3710
+   ],
+   [
+    "3j6v4wBZWR8",
+    "Générateur de mots de passe aléatoires - Les bases de Python avec Sam",
+    3441
+   ],
+   [
+    "iVajTZgMk4M",
+    "Solving Python Challenges - Python Basics with Sam",
+    3875
+   ],
+   [
+    "mvXDQNNcDu4",
+    "Python Main Function, Door Game, and More - Python Basics with Sam",
+    3773
+   ]
+  ]
+ },
+ {
+  "pid": "PLWKjhJtqVAblvI1i46ScbKV2jH1gdL7VQ",
+  "title": "Analyse de données en Python",
+  "category": "Data science",
+  "level": "Intermédiaire",
+  "author": "freeCodeCamp.org",
+  "lang": "EN",
+  "videos": [
+   [
+    "EsDFiZPljYo",
+    "Analyse de données avec Python : Partie 1 sur 6 (Cours en direct)",
+    4155
+   ],
+   [
+    "JOKJ6g3gUFE",
+    "Data Analysis with Python: Part 2 of 6 - Python Functions and Working with Files (Live Course)",
+    7968
+   ],
+   [
+    "NlZXAytUeeE",
+    "Data Analysis with Python: Part 3 of 6 Numerical Computing with Numpy (Live Course)",
+    7514
+   ],
+   [
+    "b2mLDkMSyn4",
+    "Data Analysis with Python: Part 4 of 6 - Analyzing tabular data with Pandas",
+    7435
+   ],
+   [
+    "bybjFBOBJlg",
+    "Data Analysis with Python: Part 5 of 6 - Visualization with Matplotlib and Seaborn (Live Course)",
+    8212
+   ],
+   [
+    "XRKIa4k0h2E",
+    "Data Analysis with Python: Part 6 of 6 - Exploratory Data Analysis - A Case Study [Live Course]",
+    8296
+   ]
+  ]
+ },
+ {
+  "pid": "PLjwdMgw5TTLUARYGj5EMsNpgEB3ViRdNQ",
+  "title": "Algorithmes appliqués",
+  "category": "Informatique",
+  "level": "Intermédiaire",
+  "author": "Grafikart",
+  "lang": "FR",
+  "videos": [
+   [
+    "OWBT86qoEqk",
+    "Comment compter des millions de vues ? HyperLogLog",
+    513
+   ],
+   [
+    "O8w9c20OIyg",
+    "Calculer la proximité de 2 mots avec la Distance de Levenshtein",
+    1348
+   ],
+   [
+    "EeHwu5kI6II",
+    "Comment rechercher un texte avec Boyer Moore Horspool",
+    1205
+   ]
+  ]
+ },
+ {
+  "pid": "PLjwdMgw5TTLXm09oSn-bmq08Yho7QS9fD",
+  "title": "CSS moderne",
+  "category": "Web",
+  "level": "Débutant",
+  "author": "Grafikart",
+  "lang": "FR",
+  "videos": [
+   [
+    "fwyKJwScbus",
+    "Introduction au CSS",
+    324
+   ],
+   [
+    "fEgYZlDKCyI",
+    "Les sélecteurs CSS",
+    1421
+   ],
+   [
+    "jce-1pZ5L34",
+    "Les styles de texte en CSS",
+    1236
+   ],
+   [
+    "oTQz2sCRc8s",
+    "Styles de fond & bordures en CSS",
+    1429
+   ],
+   [
+    "Ep-ybLlHf38",
+    "Comment décrire une couleur en CSS ?",
+    638
+   ],
+   [
+    "dDXnoMbMjuk",
+    "Le modèle de boîte en CSS",
+    1418
+   ],
+   [
+    "ceAqxop872w",
+    "Les unités de mesures en CSS",
+    971
+   ],
+   [
+    "6I29C_6FPPA",
+    "Les flexbox en CSS",
+    1384
+   ],
+   [
+    "DY-jJZodq5Y",
+    "Pratiquer le CSS : Créer une carte produit",
+    1363
+   ],
+   [
+    "xGcCJZEWTyI",
+    "Le positionnement en CSS",
+    1149
+   ],
+   [
+    "RuhP2caU8iQ",
+    "Les grilles en CSS",
+    1445
+   ],
+   [
+    "7OT57h_7-4A",
+    "Design responsive en CSS",
+    978
+   ],
+   [
+    "EYvisFMiqkc",
+    "Utiliser des polices personnalisées en CSS",
+    825
+   ],
+   [
+    "JtQhHHAppmI",
+    "Le reset CSS",
+    775
+   ],
+   [
+    "JJ63aDt48uE",
+    "Les variables CSS",
+    846
+   ],
+   [
+    "ixxzOs9r-Ao",
+    "Les pseudo éléments en CSS",
+    1290
+   ],
+   [
+    "KLNiq89ubRE",
+    "Overflow en CSS",
+    885
+   ],
+   [
+    "mvFwjZg0rdo",
+    "Les transformations en CSS",
+    867
+   ],
+   [
+    "eeTWce8phR0",
+    "Les animations en CSS",
+    1529
+   ],
+   [
+    "lNQYB-UH2QE",
+    "Imbrication & import en CSS",
+    616
+   ],
+   [
+    "GK4D25EhNS4",
+    "Les calques en CSS",
+    584
+   ],
+   [
+    "XKIRAfU_ysU",
+    "Pratiquer le CSS : Première maquette",
+    3970
+   ],
+   [
+    "sGnKNx1pLH8",
+    "Pratiquer le CSS : Première maquette responsive",
+    7391
+   ],
+   [
+    "x3oIY4OVWSA",
+    "Pratiquer le CSS : Maquette de restaurant",
+    1543
+   ],
+   [
+    "aCKXGNtulQQ",
+    "Apprendre le CSS : Gérer le thème foncé / clair",
+    482
+   ]
+  ]
+ },
+ {
+  "pid": "PLjwdMgw5TTLVQgowwmhNCpXfHMfM9Jove",
+  "title": "Vue.js 3",
+  "category": "JavaScript",
+  "level": "Intermédiaire",
+  "author": "Grafikart",
+  "lang": "FR",
+  "videos": [
+   [
+    "IHMLPQcHma8",
+    "Apprendre Vue.js : Introduction",
+    276
+   ],
+   [
+    "uwmh8hc0qDQ",
+    "Apprendre Vue.js : Installation",
+    396
+   ],
+   [
+    "JUSjju1Y1Ds",
+    "Apprendre Vue.js : La syntaxe .vue",
+    1444
+   ],
+   [
+    "mDnahxy80KY",
+    "Apprendre Vue.js : TP : Todolist",
+    856
+   ],
+   [
+    "IPkvHlI2L4A",
+    "Apprendre Vue.js : Propriétés calculées",
+    373
+   ],
+   [
+    "MnDe0DufM9k",
+    "Apprendre Vue.js : Les composants",
+    1006
+   ],
+   [
+    "uMisPCh3Yh0",
+    "Apprendre Vue.js : Le cycle de vie des composants",
+    595
+   ],
+   [
+    "xNFSu1hsZqI",
+    "Apprendre Vue.js : Les observateurs",
+    635
+   ],
+   [
+    "pdO0RT8Li5w",
+    "Apprendre Vue.js : TP: Quiz",
+    2521
+   ],
+   [
+    "n5T6xZ_C3nU",
+    "Apprendre Vue.js : Composition ou Option ?",
+    290
+   ],
+   [
+    "RJSybqQZJCA",
+    "Apprendre Vue.js : Comprendre la réactivité",
+    1052
+   ],
+   [
+    "DmYRjT9HD0s",
+    "Apprendre Vue.js : Transition & Animation",
+    724
+   ],
+   [
+    "-GjLleJguUg",
+    "Apprendre Vue.js : Provide et Inject",
+    524
+   ],
+   [
+    "m8SYO0UVmfo",
+    "Apprendre Vue.js : Composants & Éléments spéciaux",
+    538
+   ],
+   [
+    "fvr1E8SWFrg",
+    "Apprendre Vue.js : Vue router",
+    1259
+   ],
+   [
+    "sM1_0iXjnkE",
+    "Apprendre Vue.js : Tester ses composants",
+    1193
+   ],
+   [
+    "-G5vcQE5OZI",
+    "Apprendre Vue.js : Ecrire ses composants en TypeScript",
+    648
+   ],
+   [
+    "UqUsbf9zQ30",
+    "Apprendre Vue.js : Gérer le CSS avec Vue.js",
+    711
+   ],
+   [
+    "UASNCWe7WcE",
+    "Apprendre Vue.js : Découverte de Nuxt",
+    1854
+   ],
+   [
+    "myL61ZyqujM",
+    "Apprendre Vue.js : Tanstack Vue Query",
+    1572
+   ]
+  ]
+ },
+ {
+  "pid": "PLjwdMgw5TTLVGkLwBND6p_MwQskDC5-DY",
+  "title": "HTML et structure des pages",
+  "category": "Web",
+  "level": "Débutant",
+  "author": "Grafikart",
+  "lang": "FR",
+  "videos": [
+   [
+    "oEAuNzWXRjM",
+    "Apprendre l'HTML : Introduction",
+    202
+   ],
+   [
+    "XRoFTzGcCsw",
+    "Apprendre l'HTML : La syntaxe",
+    600
+   ],
+   [
+    "Kd4jtZq2x0I",
+    "Apprendre l'HTML : Installation de Visual Studio Code (Windows)",
+    332
+   ],
+   [
+    "yr0xmQ9vezo",
+    "Apprendre l'HTML : Installation de Visual Studio Code (MacOs)",
+    312
+   ],
+   [
+    "AH-LTjLCXXI",
+    "Apprendre l'HTML : Installation de Visual Studio Code (Linux)",
+    230
+   ],
+   [
+    "Iu8YpBnhWm4",
+    "Apprendre l'HTML : L'en-tête head",
+    749
+   ],
+   [
+    "LkZ-KqxgVQ4",
+    "Apprendre l'HTML : Les éléments textuels body",
+    1255
+   ],
+   [
+    "gJ_G-gxQRRk",
+    "Apprendre l'HTML : Les liens hypertextes",
+    1203
+   ],
+   [
+    "7T9H-P45REg",
+    "Apprendre l'HTML : Les images",
+    867
+   ],
+   [
+    "g_u3U2BtK88",
+    "Apprendre l'HTML : Les table",
+    1173
+   ],
+   [
+    "BURRD_nWJh0",
+    "Apprendre l'HTML : Les iframe",
+    453
+   ],
+   [
+    "M34IhS0Pfj8",
+    "Apprendre l'HTML : div & span",
+    566
+   ],
+   [
+    "VXNw-elEFlo",
+    "Apprendre l'HTML : L'inspecteur",
+    406
+   ],
+   [
+    "oV964Z6P9_c",
+    "Apprendre l'HTML : Qu'est ce que le W3C ?",
+    452
+   ],
+   [
+    "r-X7DutXeIY",
+    "Apprendre l'HTML : Les formulaires",
+    2053
+   ],
+   [
+    "vj-5-_h_E8w",
+    "Apprendre l'HTML : TP : Créer ses premières pages",
+    1621
+   ],
+   [
+    "0AqDNXDd_Mk",
+    "Comprendre l'encodage des caractères (pourquoi ���)",
+    847
+   ]
+  ]
+ },
+ {
+  "pid": "PLjwdMgw5TTLUEOKPg5Z5TgwAOeWkjGL69",
+  "title": "React et composants",
+  "category": "JavaScript",
+  "level": "Intermédiaire",
+  "author": "Grafikart",
+  "lang": "FR",
+  "videos": [
+   [
+    "NT0s0aOHu0Q",
+    "Apprendre React : Introduction",
+    338
+   ],
+   [
+    "KuEg1hajUmM",
+    "Apprendre React : Installation de React",
+    253
+   ],
+   [
+    "TAuiJHmvPAQ",
+    "Apprendre React : La syntaxe JSX",
+    1398
+   ],
+   [
+    "ilqxZiXnwD8",
+    "Apprendre React : Le hook useState",
+    720
+   ],
+   [
+    "rhPIw9a1CxQ",
+    "Apprendre React : Les formulaires",
+    591
+   ],
+   [
+    "FkPLzu0RlgA",
+    "Apprendre React : Le flux de données dans React",
+    230
+   ],
+   [
+    "elMAnc8lH_I",
+    "Apprendre React : TP React : Liste de produit",
+    1307
+   ],
+   [
+    "vNLwY2UlbQg",
+    "Apprendre React : Le hook useEffect",
+    1046
+   ],
+   [
+    "2Cs9H5kiNb4",
+    "Apprendre React : Le hook useMemo",
+    445
+   ],
+   [
+    "bBy8EO5S_go",
+    "Apprendre React : Le hook useRef",
+    1006
+   ],
+   [
+    "yzvh4utcEN8",
+    "Apprendre React : Créer un hook personnalisé",
+    1324
+   ],
+   [
+    "fhbBI_8s58s",
+    "Apprendre React : Mémoisation et useCallback",
+    1156
+   ],
+   [
+    "XkkUkv-gXGY",
+    "Apprendre React : Les portails",
+    261
+   ],
+   [
+    "POHZrI_WqXk",
+    "Apprendre React : Capturer les erreurs avec ErrorBoundary",
+    554
+   ],
+   [
+    "ktms8hrJ-Tk",
+    "Apprendre React : Chargement asynchrone via lazy()",
+    338
+   ],
+   [
+    "SzcPyC5Nzdo",
+    "Apprendre React : Le hook useReducer",
+    790
+   ],
+   [
+    "CeyqosSakOQ",
+    "Apprendre React : Le hook useContext",
+    1108
+   ],
+   [
+    "ZRw-xeaxn9c",
+    "Apprendre React : Tester du code react",
+    976
+   ],
+   [
+    "uhc4Fj2vvu0",
+    "Apprendre React : React router dom",
+    1452
+   ],
+   [
+    "gX4N44sPNHY",
+    "Apprendre React : Animer avec framer motion",
+    1248
+   ],
+   [
+    "sjW-t-Yul1c",
+    "Authentifier avec des cookies sur React",
+    1374
+   ],
+   [
+    "FTPdeoLTHME",
+    "React : React rendu côté serveur",
+    1376
+   ],
+   [
+    "EqiNee6K_S8",
+    "Apprendre React : Propriétés de rendu",
+    660
+   ],
+   [
+    "PS10YJ-ld2A",
+    "Apprendre React : Conclusion de la formation React",
+    249
+   ],
+   [
+    "YHk9tbqDB2k",
+    "Créer un composant polymorphe avec \"asChild\"",
+    777
+   ],
+   [
+    "VanmyVow1Ig",
+    "Découverte de Shadcn, encore une librairie de composant ?",
+    953
+   ]
+  ]
+ },
+ {
+  "pid": "PLjwdMgw5TTLXXpRlzDZq7d8iS6YXgnslt",
+  "title": "SQL et bases relationnelles",
+  "category": "Bases de données",
+  "level": "Débutant",
+  "author": "Grafikart",
+  "lang": "FR",
+  "videos": [
+   [
+    "iHKE_4KeNWQ",
+    "Apprendre et maitriser SQL : Qu'est ce que le SQL ?",
+    267
+   ],
+   [
+    "HM8ihP0MzE8",
+    "Apprendre et maitriser SQL : Démarrer avec SQLite sur VSCode",
+    244
+   ],
+   [
+    "wGqVjwNpBxY",
+    "Apprendre et maitriser SQL : Démarrer avec SQLite dans le terminal",
+    256
+   ],
+   [
+    "awnTOWQckpo",
+    "Apprendre et maitriser SQL : Démarrer avec SQLite sur TablePlus",
+    204
+   ],
+   [
+    "67pOwWxhXP4",
+    "Apprendre et maitriser SQL : Créer sa première table",
+    1159
+   ],
+   [
+    "YgyB6ZRbX9w",
+    "Apprendre et maitriser SQL : SELECT, UPDATE & INSERT",
+    1000
+   ],
+   [
+    "vYpiLn3JXiA",
+    "Apprendre et maitriser SQL : Clés primaires et index",
+    778
+   ],
+   [
+    "dJq514eor7s",
+    "Apprendre et maitriser SQL : La valeur NULL",
+    453
+   ],
+   [
+    "0vJoRP6_5tI",
+    "Apprendre et maitriser SQL : Clés étrangères et jointures",
+    1377
+   ],
+   [
+    "OxJo051TMr8",
+    "Apprendre et maitriser SQL : Schématiser avec les MCD & MLD",
+    1168
+   ],
+   [
+    "uaxczOUFCJo",
+    "Apprendre et maitriser SQL : TP Conversion du MLD",
+    2023
+   ],
+   [
+    "NXZEWKftBM0",
+    "Apprendre et maitriser SQL : Agréger les données",
+    1031
+   ],
+   [
+    "OL9T7pI-m84",
+    "Apprendre et maitriser SQL : Order et Limit",
+    455
+   ],
+   [
+    "NkdBYPodiT4",
+    "Apprendre et maitriser SQL : Requêtes imbriquées",
+    686
+   ],
+   [
+    "zRCJ_jLyv-4",
+    "Apprendre et maitriser SQL : Les transactions",
+    398
+   ],
+   [
+    "0pe3XzbjdxA",
+    "Apprendre et maitriser SQL : Les vues",
+    377
+   ],
+   [
+    "aw1Q47vSaCc",
+    "Apprendre et maitriser SQL : Les triggers",
+    831
+   ],
+   [
+    "mXg0T_LAP0I",
+    "Apprendre et maitriser SQL : Requête récursive",
+    716
+   ],
+   [
+    "qeqpmge-qZA",
+    "Apprendre et maitriser SQL : Fonction de fenêtrage",
+    732
+   ],
+   [
+    "o5TNp-4OKnw",
+    "Apprendre et maitriser SQL : Interlude, que faire maintenant ?",
+    167
+   ],
+   [
+    "WI0UfIFBOXw",
+    "Apprendre et maitriser SQL : Introduction à MySQL",
+    268
+   ],
+   [
+    "1oxLmS8MiEo",
+    "Installer de MySQL ou MariaDB sur Windows",
+    730
+   ],
+   [
+    "o2x_pZ1dk1c",
+    "Utiliser MySQL avec Visual Studio Code",
+    145
+   ],
+   [
+    "kbevrZZpu1w",
+    "Découverte de MySQL : Requêtes  de bases",
+    872
+   ],
+   [
+    "qYVQhN64Lv8",
+    "Découverte de MySQL : Données temporelles",
+    816
+   ],
+   [
+    "uSpi5CNqouM",
+    "Découverte de MySQL : Données spatiales",
+    458
+   ],
+   [
+    "OSuYt848-x4",
+    "Découverte de MySQL : Données JSON",
+    603
+   ],
+   [
+    "pazmwFz5uAs",
+    "Découverte de MySQL : Recherche FullText",
+    720
+   ],
+   [
+    "VlF-XG1vVPU",
+    "Apprendre et maitriser SQL : Gestion des permissions",
+    417
+   ],
+   [
+    "5gJ0Xxa6390",
+    "Découverte de MySQL : Procédures stockées",
+    671
+   ],
+   [
+    "O5GADAyuOPo",
+    "Découverte de MySQL : Sauvegarde ses bases avec mysqldump",
+    516
+   ],
+   [
+    "E_eswZyVFNs",
+    "Les recherches FullText sur PostgreSQL",
+    747
+   ]
+  ]
+ },
+ {
+  "pid": "PLjwdMgw5TTLXgsTQE_1PpRkC_yX47ZcGV",
+  "title": "JavaScript moderne",
+  "category": "JavaScript",
+  "level": "Débutant",
+  "author": "Grafikart",
+  "lang": "FR",
+  "videos": [
+   [
+    "gUYfRJ-v_1Y",
+    "Apprendre le JavaScript : Introduction à la formation",
+    293
+   ],
+   [
+    "GU8kxJ3P67I",
+    "Apprendre le JavaScript : Les variables",
+    1672
+   ],
+   [
+    "zwLmRotDdu8",
+    "Apprendre le JavaScript : Les conditions",
+    1897
+   ],
+   [
+    "qYuvcK8QU4c",
+    "Apprendre le JavaScript : La portée des variables",
+    254
+   ],
+   [
+    "kLdQAsrcyvk",
+    "Apprendre le JavaScript : Les boucles",
+    1119
+   ],
+   [
+    "EvHAiskwHvE",
+    "Apprendre le JavaScript : Les fonctions",
+    2283
+   ],
+   [
+    "wVuJTS8aQyA",
+    "Apprendre le JavaScript : Pratiquons les fonctions",
+    2275
+   ],
+   [
+    "2HAPViIAYjc",
+    "Apprendre le JavaScript : Les classes",
+    1806
+   ],
+   [
+    "6tC4tv9MlkI",
+    "Apprendre le JavaScript : Pratiquons les class",
+    1275
+   ],
+   [
+    "OSHPfiuDbqM",
+    "Apprendre le JavaScript : Les erreurs",
+    724
+   ],
+   [
+    "ZocfMM0qofA",
+    "Apprendre le JavaScript : Les fonctions usuelles",
+    1599
+   ],
+   [
+    "Qvr6Nh7rtAI",
+    "Apprendre le JavaScript : Le sucre syntaxique",
+    1242
+   ],
+   [
+    "kwcFfskBaag",
+    "Apprendre le JavaScript : Les timers",
+    840
+   ],
+   [
+    "05mKXSdkCJg",
+    "Apprendre le JavaScript : Promise",
+    1653
+   ],
+   [
+    "z9pcgJX1DdY",
+    "Apprendre le JavaScript : Appel HTTP avec fetch()",
+    1091
+   ],
+   [
+    "DJewHNOFqD0",
+    "Apprendre le JavaScript : Les modules",
+    692
+   ],
+   [
+    "9U-RgCzN9mI",
+    "Apprendre le JavaScript : Commentaires et JSDoc",
+    936
+   ],
+   [
+    "AD28PddTwEE",
+    "Apprendre le JavaScript : L'objet Date",
+    1277
+   ],
+   [
+    "O41U3fOOhvA",
+    "Apprendre le JavaScript : Que faire maintenant ? Front-end ou Back-end ?",
+    200
+   ],
+   [
+    "Kh0drIcQ2UI",
+    "Apprendre le JavaScript : JavaScript côté navigateur",
+    679
+   ],
+   [
+    "sXwPfnsKGiE",
+    "JavaScript côté navigateur : Manipuler le DOM",
+    2365
+   ],
+   [
+    "Rm8kxBf5Eoc",
+    "JavaScript côté navigateur : Pratiquons avec une TodoList",
+    2569
+   ],
+   [
+    "55EXq7ZjL4Q",
+    "JavaScript côté navigateur : Les écouteurs d'évènements",
+    1904
+   ],
+   [
+    "TicxcEDiP3U",
+    "JavaScript côté navigateur : Les templates",
+    619
+   ],
+   [
+    "7e4EMDOeiYE",
+    "JavaScript côté navigateur : Évènements personnalisés",
+    665
+   ],
+   [
+    "PmrHg7q5raw",
+    "JavaScript côté navigateur : Local Storage",
+    537
+   ],
+   [
+    "9AdBFTM2lVM",
+    "JavaScript côté navigateur : Manipuler les cookies",
+    990
+   ],
+   [
+    "rcShQM00mIM",
+    "JavaScript côté navigateur : Inspecter son code JavaScript",
+    985
+   ],
+   [
+    "p2UW7Wptlow",
+    "JavaScript côté navigateur : Fonctions usuelles du DOM",
+    1419
+   ],
+   [
+    "N3l-kV4nczo",
+    "JavaScript côté navigateur : IntersectionObserver",
+    667
+   ],
+   [
+    "3Hrhuz8-w2M",
+    "Apprendre le JavaScript : TP ScrollSpy",
+    1476
+   ],
+   [
+    "__3lzaZS3yc",
+    "JavaScript côté navigateur : TP : Système de commentaire",
+    2614
+   ],
+   [
+    "1hHVvuShsGo",
+    "Apprendre le JavaScript : TP, Créer un Carousel (1/4)",
+    3617
+   ],
+   [
+    "WXaDeTmZTgk",
+    "Apprendre le JavaScript : TP, Créer un Carousel, Pagination (2/4)",
+    763
+   ],
+   [
+    "eBiNsThWR70",
+    "Apprendre le JavaScript : TP, Créer un Carousel, Défilement infini (3/4)",
+    1802
+   ],
+   [
+    "jAYyeRjQJdQ",
+    "Apprendre le JavaScript : TP, Créer un Carousel, Gestion du tactile (4/4)",
+    1697
+   ],
+   [
+    "o5UAtZUx7l0",
+    "Apprendre le JavaScript : JavaScript côté serveur",
+    587
+   ],
+   [
+    "bunBbhY4da4",
+    "JavaScript côté serveur : Installer NodeJS sur Windows",
+    235
+   ],
+   [
+    "g01qBs1CpAc",
+    "JavaScript côté serveur : Installer NodeJS avec Volta",
+    249
+   ],
+   [
+    "cT6b6_XzFmI",
+    "JavaScript côté serveur : Lire et écrire des fichiers",
+    1891
+   ],
+   [
+    "O2v_ghJlVAA",
+    "JavaScript côté serveur : Les streams",
+    516
+   ],
+   [
+    "vv4_a60aoO0",
+    "Apprendre le JavaScript : Set & Map",
+    774
+   ],
+   [
+    "J6DdQdQMf9g",
+    "Exercice JavaScript : Champs de type Code (Extrait de la vidéo premium)",
+    200
+   ],
+   [
+    "ORQvQViO1v4",
+    "Apprendre le JavaScript : Décorer un objet avec les Proxy",
+    1053
+   ],
+   [
+    "Ozy211PJl-0",
+    "Exercice JavaScript : Créer un calendrier mensuel (Extrait de la vidéo premium)",
+    268
+   ],
+   [
+    "5gGHyaoOfdI",
+    "Exercice JavaScript : Créer une grille de photo (Extrait de la vidéo premium)",
+    272
+   ]
+  ]
+ },
+ {
+  "pid": "PLjwdMgw5TTLX1tQ1qDNHTsy_lrkCt4VW3",
+  "title": "TypeScript",
+  "category": "JavaScript",
+  "level": "Intermédiaire",
+  "author": "Grafikart",
+  "lang": "FR",
+  "videos": [
+   [
+    "ffCIANfx_-0",
+    "Apprendre TypeScript : Introduction",
+    713
+   ],
+   [
+    "uOuulpBs8dQ",
+    "Apprendre TypeScript : Installation",
+    624
+   ],
+   [
+    "PtsTS2S8hZM",
+    "Apprendre TypeScript : Syntaxe de base",
+    811
+   ],
+   [
+    "wxZ9mv5kbgo",
+    "Apprendre TypeScript : Type Narrowing",
+    499
+   ],
+   [
+    "dB_LbNMgVAA",
+    "Apprendre TypeScript : Alias & Generics",
+    754
+   ],
+   [
+    "MlwFhfdEVwo",
+    "Apprendre TypeScript : Les classes en TypeScript",
+    1519
+   ],
+   [
+    "sFNQeh5Oc08",
+    "Apprendre TypeScript : Type ou Interface ?",
+    432
+   ],
+   [
+    "yxCOyCqy2Jw",
+    "Apprendre TypeScript : Tuple & Enum",
+    1042
+   ],
+   [
+    "_nmlVZU_hvI",
+    "Apprendre TypeScript : Les fichiers de déclaration",
+    749
+   ],
+   [
+    "Hg9rPl7Z4zA",
+    "Apprendre TypeScript : Types utilitaires",
+    1166
+   ],
+   [
+    "wr38dKznQ3Q",
+    "Apprendre TypeScript : L'opérateur satisfies",
+    259
+   ],
+   [
+    "N5cqN4BRirs",
+    "Apprendre TypeScript : Type Challenge \"pas si facile\"",
+    1634
+   ],
+   [
+    "BxpF2vB4_iA",
+    "Apprendre TypeScript : Challenge : AlpineJS",
+    571
+   ],
+   [
+    "s8Xs2T_plIA",
+    "Apprendre TypeScript : Challenge : Forme conditionnel",
+    603
+   ],
+   [
+    "Ubo9Rhjf0ks",
+    "Apprendre TypeScript : Les décorateurs",
+    711
+   ],
+   [
+    "3ruUu-7VPLM",
+    "Apprendre TypeScript : Valider à l'exécution",
+    476
+   ]
+  ]
+ },
+ {
+  "pid": "PLjwdMgw5TTLVDv-ceONHM_C19dPW1MAMD",
+  "title": "Développement PHP",
+  "category": "Backend",
+  "level": "Débutant",
+  "author": "Grafikart",
+  "lang": "FR",
+  "videos": [
+   [
+    "cWoq5znh0vw",
+    "Apprendre le PHP : Chapitre 1, Présentation de PHP",
+    378
+   ],
+   [
+    "kj2NJpO9Z7I",
+    "Apprendre le PHP : Chapitre 2, Installer PHP sur MacOS",
+    306
+   ],
+   [
+    "OVTnj3hcHuc",
+    "Apprendre le PHP : Chapitre 3, Installer PHP sur Windows",
+    279
+   ],
+   [
+    "rvRAkeeofEI",
+    "Apprendre le PHP : Chapitre 4, Installer PHP sur Linux",
+    217
+   ],
+   [
+    "UnqJwiIPbag",
+    "Apprendre le PHP : Chapitre 5, Les variables",
+    981
+   ],
+   [
+    "l30p6dYg0yQ",
+    "Apprendre le PHP : Chapitre 6, Les tableaux",
+    839
+   ],
+   [
+    "zFqdht5bFJY",
+    "Apprendre le PHP : Chapitre 7, Les conditions",
+    1308
+   ],
+   [
+    "4C4lwPM1ESk",
+    "Apprendre le PHP : Chapitre 8, Les boucles",
+    2012
+   ],
+   [
+    "UXdvpKRQsx8",
+    "Apprendre le PHP : Chapitre 9, Les fonctions",
+    2389
+   ],
+   [
+    "wzDjK4rM67c",
+    "Apprendre le PHP : Chapitre 10, Les fonctions utilisateurs",
+    1940
+   ],
+   [
+    "XFMDnz9DwlU",
+    "Apprendre le PHP : Chapitre 11, Require & Include",
+    575
+   ],
+   [
+    "_WprUvG1mbs",
+    "Apprendre le PHP : Chapitre 12, PHP & HTML",
+    2335
+   ],
+   [
+    "pcunj2FI_-c",
+    "Apprendre le PHP : Chapitre 13, Traitement des formulaires",
+    3689
+   ],
+   [
+    "HgIlzi6QzSc",
+    "Apprendre le PHP : Chapitre 14, Les dates",
+    2977
+   ],
+   [
+    "wif5ZmUzbH8",
+    "Apprendre le PHP : Chapitre 15, Lecture de fichiers",
+    2113
+   ],
+   [
+    "pfqB5_Rbz9M",
+    "Apprendre le PHP : Chapitre 16, Écriture de fichiers",
+    989
+   ],
+   [
+    "LARX660fup0",
+    "Apprendre le PHP : Chapitre 17, Les Cookies",
+    2123
+   ],
+   [
+    "j0a1kQpELRo",
+    "Apprendre le PHP : Chapitre 18, La session",
+    475
+   ],
+   [
+    "gHNNNYd6suw",
+    "Apprendre le PHP : Chapitre 19, TP : Compteur de vues",
+    802
+   ],
+   [
+    "cyaHOnc8yl8",
+    "Apprendre le PHP : Chapitre 20, TP : Dashboard",
+    1891
+   ],
+   [
+    "haTwY4yp0lQ",
+    "Apprendre le PHP : Chapitre 21, TP : Système de connexion",
+    1161
+   ],
+   [
+    "wAiSu6oiK-Q",
+    "Apprendre le PHP : Chapitre 22, Chiffrer les mots de passe",
+    520
+   ],
+   [
+    "DhMcHjDOitE",
+    "Apprendre le PHP : Chapitre 23, L'objet DateTime",
+    1042
+   ],
+   [
+    "HUhjN12HZR0",
+    "Apprendre le PHP : Chapitre 24, Les class",
+    1082
+   ],
+   [
+    "C0EP6d2sJPc",
+    "Apprendre le PHP : Chapitre 25, Statique",
+    420
+   ],
+   [
+    "aFJL5Fbq5hM",
+    "Apprendre le PHP : Chapitre 26, L'héritage",
+    1117
+   ],
+   [
+    "aXt6zrAj3lk",
+    "Apprendre le PHP : Chapitre 27, TP : Livre d'or",
+    2697
+   ],
+   [
+    "vq7yJDuf42E",
+    "Apprendre le PHP : Chapitre 28, Utiliser une API avec cURL",
+    2472
+   ],
+   [
+    "210s8-uYSrg",
+    "Apprendre le PHP : Chapitre 29, Les Exceptions",
+    1543
+   ],
+   [
+    "oa1iXzlTs04",
+    "Apprendre le PHP : Chapitre 30, PHPDoc",
+    567
+   ],
+   [
+    "Rh7mXaZl1oc",
+    "Apprendre le PHP : Chapitre 31, PDO",
+    2453
+   ],
+   [
+    "WHtbi8S0rkI",
+    "Apprendre le PHP : Chapitre 32, Les espaces de noms",
+    681
+   ],
+   [
+    "pwD-xxtZ1g0",
+    "Apprendre le PHP : Chapitre 33, L'autoloader",
+    1260
+   ],
+   [
+    "faQyEfhqgIo",
+    "Apprendre le PHP : Chapitre 34, Utiliser des librairies tierces",
+    1069
+   ],
+   [
+    "xJLwegBM64k",
+    "Apprendre le PHP : Chapitre 35, Les fonctions anonymes",
+    1250
+   ],
+   [
+    "tbYa0rJQyoM",
+    "Apprendre le PHP : Chapitre 36, Le router",
+    1886
+   ],
+   [
+    "UAlLDgP2AUo",
+    "Apprendre le PHP : Chapitre 37, ob_start",
+    554
+   ],
+   [
+    "FEskC_x9ADE",
+    "Apprendre le PHP : Chapitre 38, Exercice : Tableau dynamique",
+    3085
+   ],
+   [
+    "a9iAgGuCTWM",
+    "Apprendre le PHP : Chapitre 39, Exercice : Classe d'authentification",
+    2377
+   ],
+   [
+    "yt7utxhDyVg",
+    "Apprendre le PHP : Chapitre 40, Exercice : Tester son code",
+    889
+   ],
+   [
+    "zCCgo30nbh8",
+    "Apprendre le PHP : Chapitre 41, Exercice : Pratiquons les tests",
+    1626
+   ],
+   [
+    "GPaOcczDXx4",
+    "Apprendre le PHP : Chapitre 42, Exercice : QueryBuilder",
+    1923
+   ],
+   [
+    "TCpoRdFwW54",
+    "Apprendre le PHP : Chapitre 43, Exercice : Classe Table",
+    2200
+   ],
+   [
+    "ypV3v-0Xsxg",
+    "Apprendre le PHP : Chapitre 44, Présentation du projet",
+    200
+   ],
+   [
+    "02PAWdiHsBk",
+    "Apprendre le PHP : Chapitre 45, Création de la structure",
+    1283
+   ],
+   [
+    "VvqkB80OSHU",
+    "Apprendre le PHP : Chapitre 46, Le routeur",
+    1051
+   ],
+   [
+    "VlEQHVl4EQ8",
+    "Apprendre le PHP : Chapitre 47, Remplir la base de données",
+    914
+   ],
+   [
+    "utcAdzVQqJ4",
+    "Apprendre le PHP : Chapitre 48, Listing d'articles",
+    1427
+   ],
+   [
+    "0Yj3dEjkaiY",
+    "Apprendre le PHP : Chapitre 49, Pagination",
+    938
+   ],
+   [
+    "0yKlUSOLY-k",
+    "Apprendre le PHP : Chapitre 50, Simplifions la gestion de l'URL",
+    1210
+   ],
+   [
+    "_RUxBdWORBM",
+    "Apprendre le PHP : Chapitre 51, Page article",
+    1355
+   ],
+   [
+    "sBwacts3L8g",
+    "Apprendre le PHP : Chapitre 52, Page catégorie",
+    621
+   ],
+   [
+    "ac-F1fYBScQ",
+    "Apprendre le PHP : Chapitre 53, Réorganisation de la pagination",
+    1744
+   ],
+   [
+    "3Jr-F8qo_rM",
+    "Apprendre le PHP : Chapitre 54, Affichage des catégories sur le listing",
+    1790
+   ],
+   [
+    "nOnDe1hBQ1Y",
+    "Apprendre le PHP : Chapitre 55, Création de la classe Table",
+    2028
+   ],
+   [
+    "ry2TRZovo6o",
+    "Apprendre le PHP : Chapitre 56, Administration du site",
+    1406
+   ],
+   [
+    "aeXdDnT34RM",
+    "Apprendre le PHP : Chapitre 57, Edition d'un article",
+    1799
+   ],
+   [
+    "L_BOSTObp2Q",
+    "Apprendre le PHP : Chapitre 58, Gestion des formulaires",
+    1447
+   ],
+   [
+    "2pWYK3CqZ8I",
+    "Apprendre le PHP : Chapitre 59, Valider les données",
+    1403
+   ],
+   [
+    "HpcsMB4IUuM",
+    "Apprendre le PHP : Chapitre 60, Création d'un article",
+    1120
+   ],
+   [
+    "wKvxqSCTGKM",
+    "Apprendre le PHP : Chapitre 61, Gestion des catégories",
+    2121
+   ],
+   [
+    "I5OJr1-Ukuc",
+    "Apprendre le PHP : Chapitre 63, Authentification",
+    1931
+   ],
+   [
+    "e-vReV3nLxw",
+    "Apprendre le PHP : Chapitre 64, Mise en ligne",
+    1556
+   ]
+  ]
+ },
+ {
+  "pid": "PLO_fdPEVlfKoanjvTJbIbd9V5d9Pzp8Rw",
+  "title": "Deep learning en Python",
+  "category": "Deep learning",
+  "level": "Avancé",
+  "author": "Machine Learnia",
+  "lang": "FR",
+  "videos": [
+   [
+    "XUFLq6dKQok",
+    "FORMATION DEEP LEARNING COMPLETE (2021)",
+    1857
+   ],
+   [
+    "VlMm4VZ6lk4",
+    "LE PERCEPTRON - DEEP LEARNING (02)",
+    1485
+   ],
+   [
+    "JtmzCiVKAR4",
+    "LES GRADIENTS D'UN NEURONE - DEEP LEARNING (03)",
+    2032
+   ],
+   [
+    "P6q_w-4H6pY",
+    "La VECTORISATION des équations - DEEP LEARNING (04)",
+    1226
+   ],
+   [
+    "5TpBe7KTAHE",
+    "PROGRAMMATION d'un NEURONE ARTIFICIEL (DEEP LEARNING 5)",
+    2336
+   ],
+   [
+    "irGkDR4Zl0A",
+    "NEURONE ARTIFICIEL - CHAT VS CHIEN - DEEP LEARNING 6",
+    3509
+   ],
+   [
+    "YMP-lU-xqyc",
+    "RÉSEAU DE NEURONES (2 COUCHES) - DEEP LEARNING 7",
+    1469
+   ],
+   [
+    "lglt8BZ6Ld4",
+    "La BACK-PROPAGATION - DEEP LEARNING 8",
+    1916
+   ],
+   [
+    "LXvSdSKw9dk",
+    "PROGRAMMER UN RÉSEAU DE NEURONES à 2 COUCHES - DEEP LEARNING 9",
+    1352
+   ],
+   [
+    "4NRLysodIwY",
+    "RÉSEAU DE NEURONES PROFOND - DEEP LEARNING 10",
+    1619
+   ]
+  ]
+ },
+ {
+  "pid": "PLO_fdPEVlfKoHQ3Ua2NtDL4nmynQC8YiS",
+  "title": "Modèles avec scikit-learn",
+  "category": "Machine learning",
+  "level": "Intermédiaire",
+  "author": "Machine Learnia",
+  "lang": "FR",
+  "videos": [
+   [
+    "P6kSc3qVph0",
+    "PYTHON SKLEARN: KNN, LinearRegression et SUPERVISED LEARNING (20/30)",
+    1207
+   ],
+   [
+    "w_bLGK4Pteo",
+    "PYTHON SKLEARN -  MODEL SELECTION : Train_test_split, Cross Validation, GridSearchCV (21/30)",
+    1309
+   ],
+   [
+    "VoyMOVfCSfc",
+    "CROSS-VALIDATION SKLEARN PYTHON (Techniques expliquées en Français)",
+    1271
+   ],
+   [
+    "zPEaC_yvL_k",
+    "Sklearn make_scorer tutoriel : Créer vos propres métriques.",
+    791
+   ],
+   [
+    "_TE9fDgtOaE",
+    "MÉTRIQUES de RÉGRESSIONS en DATA SCIENCE (Coefficient de Détermination, Erreur Quadratique, etc... )",
+    1081
+   ],
+   [
+    "41mnga4ptso",
+    "SKLEARN PIPELINE AVANCÉE",
+    840
+   ],
+   [
+    "QVEJJNsz-eM",
+    "SKLEARN IMPUTER : NETTOYAGE DE DONNÉES",
+    722
+   ],
+   [
+    "OGWwzm304Xs",
+    "PYTHON SKLEARN PRE-PROCESSING + PIPELINE (22/30)",
+    2263
+   ],
+   [
+    "T4nZDuakYlU",
+    "FEATURE SELECTION avec SKLEARN (23/30)",
+    1566
+   ],
+   [
+    "FTtzd31IAOw",
+    "APPRENTISSAGE NON-SUPERVISÉ avec Python (24/30)",
+    2473
+   ],
+   [
+    "7C_YpudYtw8",
+    "ENSEMBLE LEARNING : BAGGING, BOOSTING et STACKING (25/30)",
+    1557
+   ]
+  ]
+ },
+ {
+  "pid": "PLO_fdPEVlfKqMDNmCFzQISI2H_nJcEDJq",
+  "title": "Python pour le machine learning",
+  "category": "Python",
+  "level": "Débutant",
+  "author": "Machine Learnia",
+  "lang": "FR",
+  "videos": [
+   [
+    "82KLS2C_gNQ",
+    "FORMATION PYTHON MACHINE LEARNING (2020) (1/30)",
+    510
+   ],
+   [
+    "doFpNjdmsw8",
+    "PYTHON VARIABLES ET FONCTIONS (2/30)",
+    902
+   ],
+   [
+    "x_Jeyvw7n9I",
+    "PYTHON IF/ELSE, WHILE, FOR (3/30)",
+    797
+   ],
+   [
+    "5UOSiCPu5aM",
+    "PYTHON LISTES et TUPLES (4/30)",
+    1136
+   ],
+   [
+    "QR-gUWAeLqs",
+    "PYTHON DICTIONNAIRES (5/30)",
+    742
+   ],
+   [
+    "Whoe3p-sGEY",
+    "PYTHON LIST DICT COMPREHENSION (6/30)",
+    725
+   ],
+   [
+    "v7OTVy6whEY",
+    "PYTHON BUILT-IN FUNCTIONS (7/30)",
+    1240
+   ],
+   [
+    "mSh4h-J0z1c",
+    "PYTHON MODULES ET PACKAGES (8/30)",
+    1208
+   ],
+   [
+    "2LdLiCtVUEA",
+    "PYTHON PROGRAMMATION ORIENTÉE OBJET et impact en machine learning (9/30)",
+    605
+   ],
+   [
+    "NzDQTrqsxas",
+    "PYTHON NUMPY machine learning (10/30)",
+    1473
+   ],
+   [
+    "vw4u9uBFFqU",
+    "PYTHON NUMPY Indexing Slicing Masking (11/30)",
+    1153
+   ],
+   [
+    "RwFiNlL4Q8g",
+    "PYTHON NUMPY STATISTIQUES et MATHÉMATIQUES (12/30)",
+    1819
+   ],
+   [
+    "lIESSFHGalA",
+    "PYTHON NUMPY BROADCASTING (13/30)",
+    993
+   ],
+   [
+    "O_OeWxpnUc0",
+    "MATPLOTLIB - Les Bases ! (14/30)",
+    1133
+   ],
+   [
+    "MILtbfrMGL4",
+    "MATPLOTLIB - Graphiques Importants (15/30)",
+    1479
+   ],
+   [
+    "P0Xr5TIML8U",
+    "SCIPY PYTHON Tutoriel - Optimize, Fourier, NdImage (16/30)",
+    1812
+   ],
+   [
+    "zZkNOdBWgFQ",
+    "PANDAS PYTHON Français - Introduction + Analyse du Titanic (17/30)",
+    1050
+   ],
+   [
+    "qHRLG5hsW9I",
+    "PANDAS PYTHON Tutoriel Français - Time Series (18/30)",
+    1530
+   ],
+   [
+    "xYgfIRzNPlo",
+    "SEABORN PYTHON TUTORIEL PAIRPLOT etc : Les PLUS BEAUX GRAPHIQUES en 1 Ligne de Code ! (19/30)",
+    1067
+   ],
+   [
+    "1bJYEE9qgS4",
+    "DATA SCIENCE ET DÉMARCHE DE TRAVAIL (26/30)",
+    1017
+   ],
+   [
+    "u64sWJEP4S0",
+    "EXPLORATORY DATA ANALYSIS - CORRIGÉ (27/30)",
+    3973
+   ],
+   [
+    "x8yu8sq8mdw",
+    "PRÉ-TRAITEMENT DE DONNÉES avec Python (28/30)",
+    2696
+   ],
+   [
+    "r58meM7ieaQ",
+    "MODÈLE DE MACHINE LEARNING - Covid19 (29/30)",
+    2212
+   ],
+   [
+    "6ThM6GVSzNI",
+    "Apprendre le Machine Learning : Que faire maintenant ??? (30/30)",
+    430
+   ]
+  ]
+ },
+ {
+  "pid": "PLO_fdPEVlfKqUF5BPKjGSh7aV9aBshrpY",
+  "title": "Fondamentaux du machine learning",
+  "category": "Machine learning",
+  "level": "Débutant",
+  "author": "Machine Learnia",
+  "lang": "FR",
+  "videos": [
+   [
+    "EUD07IiviJg",
+    "FORMATION MACHINE LEARNING (2019) - ML#1",
+    452
+   ],
+   [
+    "K9z0OD22My4",
+    "APPRENTISSAGE SUPERVISÉ : LES 4 ÉTAPES - ML#2",
+    521
+   ],
+   [
+    "wg7-roETbbM",
+    "LA RÉGRESSION LINÉAIRE (partie 1/2) - ML#3",
+    699
+   ],
+   [
+    "rcl_YRyoLIY",
+    "DESCENTE DE GRADIENT (GRADIENT DESCENT) - ML#4",
+    824
+   ],
+   [
+    "a3wYV2qXcMY",
+    "MATRICES ET NUMPY - ML#5",
+    667
+   ],
+   [
+    "8Y3r7F47Xfo",
+    "RÉGRESSION LINÉAIRE (partie 2/2) - ML#6",
+    817
+   ],
+   [
+    "8GBzamEdMOI",
+    "PYTHON : L'ESSENTIEL POUR MACHINE LEARNING - ML#7",
+    1004
+   ],
+   [
+    "vG6tDQc86Rs",
+    "RÉGRESSION LINÉAIRE NUMPY - ML#8",
+    1408
+   ],
+   [
+    "cpltYCNLIt0",
+    "RÉGRESSION LINÉAIRE MULTIPLE AVEC NUMPY - ML#9",
+    887
+   ],
+   [
+    "FVdOVR9ahXg",
+    "ÉQUATIONS NORMALES : D'où viennent-elles ? (Vidéo Archive juin 2019)",
+    460
+   ]
+  ]
+ },
+ {
+  "pid": "PLblh5JKOoLUJi29IizTBupf0Yrn1l6ntB",
+  "title": "Maximum de vraisemblance",
+  "category": "Statistiques",
+  "level": "Avancé",
+  "author": "StatQuest",
+  "lang": "EN",
+  "videos": [
+   [
+    "Dn6b9fCIUpM",
+    "Estimation du maximum de vraisemblance pour la loi normale, étape par étape !!!",
+    1190
+   ],
+   [
+    "4KKV9yZCoM4",
+    "Maximum Likelihood for the Binomial Distribution, Clearly Explained!!!",
+    684
+   ],
+   [
+    "p3T-_LMrvBc",
+    "Estimation du maximum de vraisemblance pour la loi exponentielle, expliquée simplement !!!",
+    579
+   ],
+   [
+    "pYxNSUDSFH4",
+    "En statistiques, probabilité n'est pas vraisemblance.",
+    301
+   ],
+   [
+    "XepXtl9YKwc",
+    "Vraisemblance maximale, expliquée simplement !!!",
+    372
+   ]
+  ]
+ },
+ {
+  "pid": "PLblh5JKOoLULU0irPgs1SnKO6wqVjKUsQ",
+  "title": "XGBoost",
+  "category": "Machine learning",
+  "level": "Avancé",
+  "author": "StatQuest",
+  "lang": "EN",
+  "videos": [
+   [
+    "OtD8wVaFm6E",
+    "XGBoost Partie 1 (sur 4) : Régression",
+    1546
+   ],
+   [
+    "8b1JEDvenQU",
+    "XGBoost Partie 2: Arbres XGBoost pour la classification",
+    1518
+   ],
+   [
+    "ZVFeW798-2I",
+    "XGBoost partie 3 (sur 4) : Détails mathématiques",
+    1644
+   ],
+   [
+    "oRrKeUCEbq8",
+    "XGBoost Partie 4 (sur 4) : Optimisations incroyablement intéressantes",
+    1467
+   ],
+   [
+    "GrJP9FLV3FE",
+    "XGBoost en Python du début à la fin",
+    3403
+   ]
+  ]
+ },
+ {
+  "pid": "PLblh5JKOoLUL3IJ4-yor0HzkqDQ3JmJkc",
+  "title": "Machines à vecteurs de support",
+  "category": "Machine learning",
+  "level": "Avancé",
+  "author": "StatQuest",
+  "lang": "EN",
+  "videos": [
+   [
+    "efR1C6CvhmE",
+    "Machines à vecteurs de support, partie 1 (sur 3) : Concepts principaux !!!",
+    1232
+   ],
+   [
+    "Toet3EiSFcM",
+    "Machines à vecteurs de support, partie 2 : le noyau polynomial (partie 2 sur 3)",
+    435
+   ],
+   [
+    "Qc5IyLW_hns",
+    "Machines à vecteurs de support, partie 3 : le noyau radial (RBF) (partie 3 sur 3)",
+    952
+   ],
+   [
+    "8A7L0GsBiLQ",
+    "Support Vector Machines in Python from Start to Finish.",
+    2689
+   ]
+  ]
+ },
+ {
+  "pid": "PLblh5JKOoLUJjeXUvUE0maghNuY2_5fY6",
+  "title": "Gradient boosting",
+  "category": "Machine learning",
+  "level": "Avancé",
+  "author": "StatQuest",
+  "lang": "EN",
+  "videos": [
+   [
+    "3CC4N4z3GJc",
+    "Gradient Boost Partie 1 (sur 4) : Idées principales de la régression",
+    952
+   ],
+   [
+    "2xudPOBz-vs",
+    "Gradient Boost partie 2 (sur 4) : Détails sur la régression",
+    1606
+   ],
+   [
+    "jxuNLH5dXCs",
+    "Gradient Boost Partie 3 (sur 4) : Classification",
+    1023
+   ],
+   [
+    "StWY5QWMXCw",
+    "Gradient Boost partie 4 (sur 4) : Détails sur la classification",
+    2220
+   ]
+  ]
+ },
+ {
+  "pid": "PLblh5JKOoLUK0FLuzwntyYI10UQFUhsY9",
+  "title": "Bases des statistiques",
+  "category": "Statistiques",
+  "level": "Débutant",
+  "author": "StatQuest",
+  "lang": "EN",
+  "videos": [
+   [
+    "qBigTkBLU6g",
+    "StatQuest : Les histogrammes, expliqués clairement",
+    222
+   ],
+   [
+    "oI3hZJqXJuc",
+    "Les idées principales derrière les distributions de probabilité",
+    315
+   ],
+   [
+    "rzFX5NWojp0",
+    "La loi normale, expliquée simplement !!!",
+    313
+   ],
+   [
+    "vikkiwjQqfU",
+    "Paramètres de population et estimations, expliqués simplement !!!",
+    871
+   ],
+   [
+    "SzZ6GpcfoQY",
+    "Calcul de la moyenne, de la variance et de l'écart-type, expliqués simplement !!!",
+    862
+   ],
+   [
+    "yQhTtdq_y9M",
+    "Qu'est-ce qu'un modèle (mathématique) ?",
+    225
+   ],
+   [
+    "0oc49DyA3hU",
+    "Tests d'hypothèses et hypothèse nulle, expliqués clairement !",
+    881
+   ],
+   [
+    "5koKb5B_YWo",
+    "Hypothèses alternatives : Idées principales !!!",
+    590
+   ],
+   [
+    "vemZtEM63GY",
+    "Valeurs p : ce qu'elles sont et comment les interpréter",
+    681
+   ],
+   [
+    "udyAvvaMjfM",
+    "Le test exact de Fisher et la loi hypergéométrique",
+    315
+   ],
+   [
+    "JQc3yx0-Q9E",
+    "Comment calculer les valeurs p",
+    1515
+   ],
+   [
+    "HDCOUXE3HMM",
+    "Le p-hacking : qu’est-ce que c’est et comment l’éviter !",
+    825
+   ],
+   [
+    "L3nlGfSyHV0",
+    "Taux de faux positifs (FDR) expliqués clairement",
+    1107
+   ],
+   [
+    "Rsc5znwR5FA",
+    "La puissance statistique, expliquée clairement !",
+    499
+   ],
+   [
+    "VX_M3tIyiYk",
+    "Analyse de puissance, expliquée clairement !",
+    1005
+   ],
+   [
+    "qtaqvPAeEJY",
+    "La covariance, expliquée clairement !!!",
+    1343
+   ],
+   [
+    "xZ_z8KWkhXE",
+    "Pearson's Correlation, Clearly Explained!!!",
+    1153
+   ],
+   [
+    "_IgyaD7vOOA",
+    "Probabilités conditionnelles, expliquées simplement !!!",
+    656
+   ],
+   [
+    "9wCnvr7Xw4E",
+    "Théorème de Bayes, expliqué clairement !!!!",
+    840
+   ],
+   [
+    "KLs_7b7SKi4",
+    "Espérances mathématiques, idées principales !!!",
+    819
+   ],
+   [
+    "OSPr6G6Ka-U",
+    "Expected Values for Continuous Variables!!!",
+    1184
+   ],
+   [
+    "J8jNoF-K8E8",
+    "La loi binomiale et le test binomial, expliqués simplement !!!",
+    947
+   ],
+   [
+    "YAlJCEDH2uY",
+    "Le théorème central limite, expliqué simplement !!!",
+    455
+   ],
+   [
+    "Exk0OoRG0PQ",
+    "La différence entre les réplicats techniques et biologiques",
+    327
+   ],
+   [
+    "67zCIqdeXpo",
+    "Taille d'échantillon et taille d'échantillon effective, expliquées clairement !!!",
+    393
+   ],
+   [
+    "A82brFpdr9g",
+    "Écart-type vs Erreur-type, expliqués simplement !!!",
+    172
+   ],
+   [
+    "XNgt7F6FqDU",
+    "L'erreur standard, clairement expliquée !",
+    704
+   ],
+   [
+    "Xz0x-8-cgaQ",
+    "Les bases du bootstrap !!!",
+    567
+   ],
+   [
+    "N4ZQQqyIf6k",
+    "Utiliser le bootstrapping pour calculer des p-values !!!",
+    488
+   ],
+   [
+    "RiEZ_hEf96A",
+    "Les graphiques en barres sont meilleurs que les diagrammes circulaires",
+    105
+   ],
+   [
+    "fHLhBnmwUM0",
+    "Les boîtes à moustaches sont géniales !!!",
+    153
+   ],
+   [
+    "VSi0Z04fWj0",
+    "Les logarithmes, expliqués simplement !!!",
+    937
+   ],
+   [
+    "TqOeMYtOc1w",
+    "Confidence Intervals, Clearly Explained!!!",
+    402
+   ],
+   [
+    "2AQKmw14mHM",
+    "R-squared, Clearly Explained!!!",
+    661
+   ],
+   [
+    "aFDOzpTeg0s",
+    "L'essence de la régression linéaire !!!",
+    1921
+   ],
+   [
+    "PaFPbb66DxQ",
+    "Les idées principales de l'ajustement d'une droite à des données (Les idées principales des moind...",
+    562
+   ],
+   [
+    "Vf7oJ6z2LCc",
+    "Lowess et Loess, expliqués clairement !!!",
+    610
+   ],
+   [
+    "7ArmBVF2dCs",
+    "La régression linéaire, expliquée clairement !",
+    1647
+   ],
+   [
+    "u1cc1r_Y7M0",
+    "Régression linéaire sous R, étape par étape",
+    301
+   ],
+   [
+    "zITIFTsivN8",
+    "Régression multiple, expliquée simplement !!!",
+    325
+   ],
+   [
+    "hokALdIst8k",
+    "Régression multiple avec R, étape par étape !",
+    463
+   ],
+   [
+    "NF5_btOaCig",
+    "Utiliser les modèles linéaires pour les tests t et l'ANOVA, clairement expliqué !!!",
+    698
+   ],
+   [
+    "CqLGvwi-5Pc",
+    "Matrices de plan d'expérience pour les modèles linéaires, expliquées clairement !!!",
+    880
+   ],
+   [
+    "XLCWeSVzHUU",
+    "Échantillonnage d'une distribution, expliqué clairement !!!",
+    229
+   ],
+   [
+    "i4iUvjsGCMc",
+    "Bam !!! Expliqué clairement !!!",
+    169
+   ],
+   [
+    "KEofcJ1tfkI",
+    "StatQuickie : Seuil de signification",
+    400
+   ],
+   [
+    "nnBJeb_I-q8",
+    "StatQuickie : Quel test t choisir",
+    310
+   ],
+   [
+    "bsZGt-caXO4",
+    "StatQuest:  One or Two Tailed P-Values",
+    426
+   ],
+   [
+    "IFKQLDmRK0Y",
+    "Quantiles et centiles, expliqués simplement !!!",
+    390
+   ],
+   [
+    "okjYjClSjOg",
+    "StatQuest: graphiques quantiles-quantiles (graphiques QQ), clairement expliqués",
+    416
+   ],
+   [
+    "ecjN6Xpv6SE",
+    "Normalisation des quantiles, expliquée clairement !",
+    292
+   ],
+   [
+    "ARfXDSkQf1Y",
+    "Cotes et logarithme des cotes, expliqués clairement !",
+    691
+   ],
+   [
+    "8nm0G-1uJzA",
+    "Les rapports de cotes et le logarithme des rapports de cotes, expliqués clairement !",
+    980
+   ],
+   [
+    "6fWk_lQ_K5A",
+    "Frank Starmer expliqué simplement (comment mon père a influencé StatQuest !!!)",
+    388
+   ],
+   [
+    "sHRBg6BhKjI",
+    "Pourquoi diviser par n sous-estime la variance",
+    1035
+   ]
+  ]
+ },
+ {
+  "pid": "PLDoPjvoNmBAw_t_XWUFbBX-c9MafPk9ji",
+  "title": "HTML en arabe",
+  "category": "Web",
+  "level": "Débutant",
+  "author": "Elzero Web School",
+  "lang": "AR",
+  "videos": [
+   [
+    "6QAELgirvjs",
+    "Learn HTML In Arabic 2021 - #01 - Introduction and What I Need To Learn",
+    665
+   ],
+   [
+    "7LxA9qXUY5k",
+    "Learn HTML In Arabic 2021 - #02 - Elements And Browser",
+    255
+   ],
+   [
+    "QG5aEmS9Fu0",
+    "Learn HTML In Arabic 2021 - #03 - First Project And First Page",
+    544
+   ],
+   [
+    "dVgTBEYCseU",
+    "Learn HTML In Arabic 2021 - #04 - Head And Nested Elements",
+    481
+   ],
+   [
+    "3lXuWHtm7PM",
+    "Learn HTML In Arabic 2021 - #05 - Comments And Use Cases",
+    293
+   ],
+   [
+    "sBFemL2Mfj4",
+    "Learn HTML In Arabic 2021 - #06 - Doctype And Standard And Quirks Mode",
+    208
+   ],
+   [
+    "XxkX8wnRq3s",
+    "Learn HTML In Arabic 2021 - #07 - Headings And Use Cases",
+    366
+   ],
+   [
+    "S58smWj5Yn0",
+    "Learn HTML In Arabic 2021 - #08 - Syntax And Tests",
+    292
+   ],
+   [
+    "Fpibp-291xQ",
+    "Learn HTML In Arabic 2021 - #09 - Paragraph Element",
+    248
+   ],
+   [
+    "nCpNsMgyzh4",
+    "Learn HTML In Arabic 2021 - #10 - Elements Attributes",
+    239
+   ],
+   [
+    "zhwqvfoi50Q",
+    "Learn HTML In Arabic 2021 - #11 - Formatting Elements",
+    666
+   ],
+   [
+    "7TQhxAOjd1w",
+    "Learn HTML In Arabic 2021 - #12 - Links - Anchor Tag",
+    441
+   ],
+   [
+    "FmIUk3bWGmU",
+    "Learn HTML In Arabic 2021 - #13 - Image And Deal With Paths",
+    413
+   ],
+   [
+    "8Z7zR-UGjcQ",
+    "Learn HTML In Arabic 2021 - #14 - Lists - UL, OL, DL",
+    565
+   ],
+   [
+    "SUW49Jjxvac",
+    "Learn HTML In Arabic 2021 - #15 - Table",
+    713
+   ],
+   [
+    "T2myRpY2iN4",
+    "Learn HTML In Arabic 2021 - #16 - Span And Break And Horizontal Rule",
+    313
+   ],
+   [
+    "IGeh2mlM9Rg",
+    "Learn HTML In Arabic 2021 - #17 - Div And How To Use",
+    460
+   ],
+   [
+    "B8raKziIYyY",
+    "Learn HTML In Arabic 2021 - #18 - HTML Entities",
+    273
+   ],
+   [
+    "xlQwlfvrDuI",
+    "Learn HTML In Arabic 2021 - #19 - Semantic Elements",
+    386
+   ],
+   [
+    "r6LhFImQxeE",
+    "Learn HTML In Arabic 2021 - #20 - Layout With Div And Classes",
+    352
+   ],
+   [
+    "uj5lC-GQPEw",
+    "Learn HTML In Arabic 2021 - #21 - Layout With Semantic Elements",
+    272
+   ],
+   [
+    "KltQb6cJSd8",
+    "Learn HTML In Arabic 2021 - #22 - Audio",
+    369
+   ],
+   [
+    "oJbo28ewnL4",
+    "Learn HTML In Arabic 2021 - #23 - Video",
+    564
+   ],
+   [
+    "inC9gWjNMJI",
+    "Learn HTML In Arabic 2021 - #24 - Form Part 1 - Input Types And Label",
+    401
+   ],
+   [
+    "3xd1IQ3llBk",
+    "Learn HTML In Arabic 2021 - #25 - Form Part 2 - Required, Placeholder, Value",
+    505
+   ],
+   [
+    "Anfn7RzoDHw",
+    "Learn HTML In Arabic 2021 - #26 - Form Part 3 - Action, Name, Method",
+    401
+   ],
+   [
+    "ZUax-YsT57I",
+    "Learn HTML In Arabic 2021 - #27 - Form Part 4 - Hidden, Reset, Color, Range, Number",
+    434
+   ],
+   [
+    "rpPIRitcAn8",
+    "Learn HTML In Arabic 2021 - #28 - Form Part 5 - ReadOnly, Disabled, Autofocus",
+    435
+   ],
+   [
+    "YAcn1MyAcDM",
+    "Learn HTML In Arabic 2021 - #29 - Form Part 6 - Radio And Checkbox",
+    604
+   ],
+   [
+    "HGB42mnD0o4",
+    "Learn HTML In Arabic 2021 - #30 - Form Part 7 - Select And Textarea",
+    491
+   ],
+   [
+    "cSmE9cVeaYg",
+    "Learn HTML In Arabic 2021 - #31 - Form Part 8 - File, Search, URL, Time",
+    309
+   ],
+   [
+    "X_TGbRuZ80Q",
+    "Learn HTML In Arabic 2021 - #32 - Form Part 9 - Data List, Novalidate, Target",
+    314
+   ],
+   [
+    "AzjtVtxoBLc",
+    "Learn HTML In Arabic 2021 - #33 - Q, BlockQuote, Wbr, Bdi, Button",
+    372
+   ],
+   [
+    "aycYLVSOtZo",
+    "Learn HTML In Arabic 2021 - #34 - iFrame, Pre, Code",
+    329
+   ],
+   [
+    "lSqXHePabFo",
+    "Learn HTML In Arabic 2021 - #35 - Accessibility Intro",
+    484
+   ],
+   [
+    "UnTxFfbpqco",
+    "Learn HTML In Arabic 2021 - #36 - ARIA And Screen Readers",
+    523
+   ],
+   [
+    "ysJQH5uPfTg",
+    "Learn HTML In Arabic 2021 - #37 - The End And What To Do",
+    193
+   ]
+  ]
+ },
+ {
+  "pid": "PLDoPjvoNmBAzjsz06gkzlSrlev53MGIKe",
+  "title": "CSS en arabe",
+  "category": "Web",
+  "level": "Débutant",
+  "author": "Elzero Web School",
+  "lang": "AR",
+  "videos": [
+   [
+    "X1ulCwyhCVM",
+    "Learn CSS In Arabic 2021 - #01 - Introduction And What I Need To Learn",
+    502
+   ],
+   [
+    "89VLfs-wpEY",
+    "Learn CSS In Arabic 2021 - #02 - Your First Project And Syntax",
+    521
+   ],
+   [
+    "66sjwQ-hB64",
+    "Learn CSS In Arabic 2021 - #03 - Element Styling",
+    385
+   ],
+   [
+    "xkNpIsbxMuo",
+    "Learn CSS In Arabic 2021 - #04 - Name Conventions And Rules",
+    482
+   ],
+   [
+    "-srybsn3YDM",
+    "Learn CSS In Arabic 2021 - #05 - Background - Color, Image, Repeat",
+    475
+   ],
+   [
+    "8sooTBY5C4w",
+    "Learn CSS In Arabic 2021 - #06 - Background - Attachment, Position, Size",
+    489
+   ],
+   [
+    "-wdlA-wFv9A",
+    "Learn CSS In Arabic 2021 - #07 - Padding",
+    542
+   ],
+   [
+    "LEJkJ0AiKDw",
+    "Learn CSS In Arabic 2021 - #08 - Margin",
+    496
+   ],
+   [
+    "XE7d1OoljyI",
+    "Learn CSS In Arabic 2021 - #09 - Border",
+    357
+   ],
+   [
+    "NyOaxP-Adac",
+    "Learn CSS In Arabic 2021 - #10 - Outline",
+    399
+   ],
+   [
+    "-qbGxua98To",
+    "Learn CSS In Arabic 2021 - #11 - Display - Block, Inline Block, Inline",
+    714
+   ],
+   [
+    "g2URo6kLtgg",
+    "Learn CSS In Arabic 2021 - #12 - Element Visibility And Use Cases",
+    314
+   ],
+   [
+    "NTccbXHW7AM",
+    "Learn CSS In Arabic 2021 - #13 - Grouping Multiple Selectors",
+    357
+   ],
+   [
+    "wo_S_Mfl3yg",
+    "Learn CSS In Arabic 2021 - #14 - Nesting",
+    319
+   ],
+   [
+    "GIWYpmiv1Hc",
+    "Learn CSS In Arabic 2021 - #15 - Dimensions - Width And Height",
+    494
+   ],
+   [
+    "FQLRSbVdk28",
+    "Learn CSS In Arabic 2021 - #16 - Overflow - Overflow-X And Overflow-Y",
+    293
+   ],
+   [
+    "P3xdm7md7AE",
+    "Learn CSS In Arabic 2021 - #17 - Text - Color And Shadow",
+    233
+   ],
+   [
+    "IqCXELTTymo",
+    "Learn CSS In Arabic 2021 - #18 - Text - Alignment",
+    288
+   ],
+   [
+    "E-7k6sySXwE",
+    "Learn CSS In Arabic 2021 - #19 - Text - Decoration And Transform",
+    246
+   ],
+   [
+    "Hphs2vBjmQs",
+    "Learn CSS In Arabic 2021 - #20 - Text - Spacing",
+    605
+   ],
+   [
+    "0uWk0Ucz3c4",
+    "Learn CSS In Arabic 2021 - #21 - Text - Overflow And Use Cases",
+    241
+   ],
+   [
+    "fXcY14cm4_I",
+    "Learn CSS In Arabic 2021 - #22 - Inheritance",
+    335
+   ],
+   [
+    "ftjKy7AAjVU",
+    "Learn CSS In Arabic 2021 - #23 - Typography - Font Family",
+    647
+   ],
+   [
+    "LDGfu6O5mI8",
+    "Learn CSS In Arabic 2021 - #24 - Typography - Font Size And CSS Units",
+    553
+   ],
+   [
+    "-siTKk8QqHo",
+    "Learn CSS In Arabic 2021 - #25 - Typography - Font Style And Variant And Weight",
+    286
+   ],
+   [
+    "l2Oz9QKd1PU",
+    "Learn CSS In Arabic 2021 - #26 - Mouse Cursor",
+    255
+   ],
+   [
+    "ZAb-oI23Oc4",
+    "Learn CSS In Arabic 2021 - #27 - Float And Clear",
+    543
+   ],
+   [
+    "Sujl_fq_Ofc",
+    "Learn CSS In Arabic 2021 - #28 - Mastering The CSS Calculation",
+    534
+   ],
+   [
+    "-3Q7sjYxStM",
+    "Learn CSS In Arabic 2021 - #29 - Opacity",
+    192
+   ],
+   [
+    "-q5IyjKkKSc",
+    "Learn CSS In Arabic 2021 - #30 - Position",
+    667
+   ],
+   [
+    "Parqs9bbRMY",
+    "Learn CSS In Arabic 2021 - #31 - Z-Index",
+    410
+   ],
+   [
+    "8VH59jP5s1M",
+    "Learn CSS In Arabic 2021 - #32 - Lists Styling",
+    434
+   ],
+   [
+    "WgUbPZBh5cI",
+    "Learn CSS In Arabic 2021 - #33 - Table Styling",
+    455
+   ],
+   [
+    "vEAPPfJfpk0",
+    "Learn CSS In Arabic 2021 - #34 - Pseudo Classes",
+    688
+   ],
+   [
+    "6bZCaDyimCI",
+    "Learn CSS In Arabic 2021 - #35 - Pseudo Elements - First Letter, First Line, Selection",
+    409
+   ],
+   [
+    "OIWZ4EXwlnA",
+    "Learn CSS In Arabic 2021 - #36 - Pseudo Elements - Before, After, Content",
+    667
+   ],
+   [
+    "4WT2eO8aM7U",
+    "Learn CSS In Arabic 2021 - #37 - Pseudo Elements - Content And Trainings",
+    558
+   ],
+   [
+    "ZLNzjq4U8Ws",
+    "Learn CSS In Arabic 2021 - #38 - Vendor Prefixes",
+    549
+   ],
+   [
+    "76-r7wWCdkM",
+    "Learn CSS In Arabic 2021 - #39 - Border Radius",
+    371
+   ],
+   [
+    "QGdK5Lrqxcg",
+    "Learn CSS In Arabic 2021 - #40 - Box Shadow And Examples",
+    434
+   ],
+   [
+    "9PDCOviQOwo",
+    "Learn CSS In Arabic 2021 - #41 - The Box Model And Box Sizing",
+    440
+   ],
+   [
+    "B9wYvMHLCVE",
+    "Learn CSS In Arabic 2021 - #42 - Transition",
+    808
+   ],
+   [
+    "Lpy5XkEpp2A",
+    "Learn CSS In Arabic 2021 - #43 - !Important Declaration And Use Cases",
+    323
+   ],
+   [
+    "0Zek-O9bzAo",
+    "Learn CSS In Arabic 2021 - #44 - The Margin Collapse",
+    470
+   ],
+   [
+    "qATtKrSvvEo",
+    "Learn CSS In Arabic 2021 - #45 - CSS Variables And Trainings",
+    514
+   ],
+   [
+    "JkCLL1CzNZk",
+    "Learn CSS In Arabic 2021 - #46 - Flex Box Parent - Direction, Wrap, Flow",
+    562
+   ],
+   [
+    "_ScoBsCdJ7U",
+    "Learn CSS In Arabic 2021 - #47 - Flex Box Parent - Justify Content",
+    637
+   ],
+   [
+    "Nn-tFHepLoo",
+    "Learn CSS In Arabic 2021 - #48 - Flex Box Parent - Align Items",
+    296
+   ],
+   [
+    "sOlpkte0gPs",
+    "Learn CSS In Arabic 2021 - #49 - Flex Box Parent - Align Content",
+    333
+   ],
+   [
+    "F5a6wj3hfbg",
+    "Learn CSS In Arabic 2021 - #50 - Flex Box Child - Grow, Shrink, Order",
+    416
+   ],
+   [
+    "0W8KopNcyRY",
+    "Learn CSS In Arabic 2021 - #51 - Flex Box Child - Flex Basis, Flex Shorthand",
+    538
+   ],
+   [
+    "t2e4aYHrowQ",
+    "Learn CSS In Arabic 2021 - #52 - Flex Box Child - Align Self, Games, Task",
+    203
+   ],
+   [
+    "-sUqEXFzbII",
+    "Learn CSS In Arabic 2021 - #53 - Finish Flex Froggy Game",
+    695
+   ],
+   [
+    "2v9ZhqX6YOk",
+    "Learn CSS In Arabic 2021 - #54 - Filters",
+    236
+   ],
+   [
+    "Skjr9fycnio",
+    "Learn CSS In Arabic 2021 - #55 - Gradients",
+    742
+   ],
+   [
+    "I6zKVKCewDc",
+    "Learn CSS In Arabic 2021 - #56 - Pointer Events And Caret Color",
+    280
+   ],
+   [
+    "wYSAjaB3mL8",
+    "Learn CSS In Arabic 2021 - #57 - Grid - Parent - Template Columns",
+    693
+   ],
+   [
+    "gZ3XNPelC5Y",
+    "Learn CSS In Arabic 2021 - #58 - Grid - Parent - Template Rows And Gap",
+    474
+   ],
+   [
+    "IsXAEilbm64",
+    "Learn CSS In Arabic 2021 - #59 - Grid - Parent - Justify Content And Align Content",
+    279
+   ],
+   [
+    "q6VtSllQHHo",
+    "Learn CSS In Arabic 2021 - #60 - Grid - Parent - Complete Layout With Template Areas",
+    712
+   ],
+   [
+    "7RZr_1qvR2g",
+    "Learn CSS In Arabic 2021 - #61 - Grid - Child - Grid Column And Grid Row",
+    444
+   ],
+   [
+    "BJupwn_ii8g",
+    "Learn CSS In Arabic 2021 - #62 - Grid - Child - Grid Area And Trainings",
+    396
+   ],
+   [
+    "NO4IeLSKNdw",
+    "Learn CSS In Arabic 2021 - #63 - Grid - Min, Max And Auto Fill",
+    468
+   ],
+   [
+    "-UvL4OoIsHo",
+    "Learn CSS In Arabic 2021 - #64 - Finish The Grid Garden Game",
+    1061
+   ],
+   [
+    "9KQP22oVCMg",
+    "Learn CSS In Arabic 2021 - #65 - 2D Transform - Scale",
+    295
+   ],
+   [
+    "AtOB_b0Cjyo",
+    "Learn CSS In Arabic 2021 - #66 - 2D Transform - Rotate",
+    431
+   ],
+   [
+    "PklNgYpJSXs",
+    "Learn CSS In Arabic 2021 - #67 - 2D Transform - Translate",
+    318
+   ],
+   [
+    "N2G8JUK7kJs",
+    "Learn CSS In Arabic 2021 - #68 - 2D Transform - Skew",
+    301
+   ],
+   [
+    "OsypTHsvnVI",
+    "Learn CSS In Arabic 2021 - #69 - 2D Transform - Matrix",
+    436
+   ],
+   [
+    "DW0-7s_xJ90",
+    "Learn CSS In Arabic 2021 - #70 - Transform - Origin",
+    509
+   ],
+   [
+    "WF9LU1IIERM",
+    "Learn CSS In Arabic 2021 - #71 - 3D Transform - Rotate",
+    372
+   ],
+   [
+    "FnIdCYWmJ8A",
+    "Learn CSS In Arabic 2021 - #72 - 3D Transform - Translate, Perspective, Perspective Origin",
+    288
+   ],
+   [
+    "7G-a-PHsGyM",
+    "Learn CSS In Arabic 2021 - #73 - 3D Transform - Backface Visibility And Flip Product",
+    557
+   ],
+   [
+    "cfq7u52lvfI",
+    "Learn CSS In Arabic 2021 - #74 - Animation - KeyFrames, Name, Duration",
+    416
+   ],
+   [
+    "NPy2GGDX-kg",
+    "Learn CSS In Arabic 2021 - #75 - Animation - Iteration Count, Timing Function, Spinner Loading",
+    268
+   ],
+   [
+    "P2QAAXONOac",
+    "Learn CSS In Arabic 2021 - #76 - Animation - Direction, Fill Mode, Play State, Delay",
+    664
+   ],
+   [
+    "9Q8W2YK3dyk",
+    "Learn CSS In Arabic 2021 - #77 - Up And Down Loading Animation Training",
+    362
+   ],
+   [
+    "PbKHU1Fb1oQ",
+    "Learn CSS In Arabic 2021 - #78 - CSS Selectors Reference Part 1",
+    568
+   ],
+   [
+    "WPOpfk_eCVE",
+    "Learn CSS In Arabic 2021 - #79 - CSS Selectors Reference Part 2",
+    557
+   ],
+   [
+    "NJThXQrhmB0",
+    "Learn CSS In Arabic 2021 - #80 - CSS Selectors Reference Part 3",
+    613
+   ],
+   [
+    "s6vDg-XoZ_Y",
+    "Learn CSS In Arabic 2021 - #81 - CSS Selectors Reference Part 4",
+    554
+   ],
+   [
+    "eN9HxtDHREM",
+    "Learn CSS In Arabic 2021 - #82 - CSS Selectors Reference Part 5",
+    477
+   ],
+   [
+    "F9FAcVwSV4c",
+    "Learn CSS In Arabic 2021 - #83 - Media Queries And Responsive Designs Intro",
+    542
+   ],
+   [
+    "b2rWjPIZDT0",
+    "Learn CSS In Arabic 2021 - #84 - Media Queries And Responsive Designs Standards",
+    691
+   ],
+   [
+    "QdXQ0Wa9oPY",
+    "Learn CSS In Arabic 2021 - #85 - Media Queries And Responsive Designs Practice",
+    704
+   ],
+   [
+    "xkFDwIPOzik",
+    "Learn CSS In Arabic 2021 - #86 - Create Your Framework",
+    600
+   ],
+   [
+    "iueBHixQyX0",
+    "Learn CSS In Arabic 2021 - #87 - CSS Global Values",
+    643
+   ],
+   [
+    "YKUkssSbVls",
+    "Learn CSS In Arabic 2021 - #88 - The End And How To Master HTML And CSS",
+    406
+   ]
+  ]
+ }
+]

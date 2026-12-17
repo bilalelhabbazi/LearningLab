@@ -1,0 +1,106 @@
+/* Learning workspace */
+.app aside{overflow-y:auto;z-index:4}
+.app:not(.welcome) aside{padding:26px 18px}
+.app:not(.welcome) .nav-label{margin-top:30px}
+.learner-nav .nav-item{font-size:14px;padding:12px 11px;line-height:1.35;display:flex;align-items:center;gap:10px}
+.learner-nav .nav-item.active{background:#174c40;color:white}
+.learner-nav .nav-item span{font-size:16px;min-width:17px;text-align:center}
+.app:not(.welcome) .aside-note{display:none}
+.preferences{display:flex;gap:7px;align-items:center;justify-content:flex-end;padding-top:14px}
+.preferences button,.preferences select,.lab button:not([class]){border:1px solid #d7dfd6;border-radius:8px;padding:8px 12px;background:#fff;color:#214638;font-size:13px}
+.preferences button{font-size:18px;line-height:1}
+.preferences+header{height:62px}
+.lab{margin:18px 0;overflow-wrap:anywhere}
+.labtop{padding:22px 0 12px}
+.labtop h1{font:700 clamp(30px,3vw,44px)/1.15 Manrope,sans-serif;letter-spacing:-1.5px;margin:8px 0 16px}
+.sheet{border:1px solid #dce6dc;padding:clamp(15px,2.1vw,30px);border-radius:18px;background:#fff;margin:18px 0;min-width:0}
+.lab p,.lab li,.lab label,.sheet{line-height:1.65}
+.lab p,.lab li,.lab label{font-size:14px}
+.lab p{margin:9px 0 14px}
+.sheet summary,.lab summary{cursor:pointer;padding:9px 0;font-weight:600}
+.lab details{padding:8px 0;border-top:1px solid #e1e8e0}
+.lab button:disabled{opacity:.5;cursor:not-allowed}
+.lab progress{accent-color:#258063;height:12px;width:100%;margin-block:8px;display:block}
+.lab small{color:#60776a;font-size:12px;display:block;margin-top:4px}
+.flexline,.switches{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.flexline{margin:12px 0}
+.flexline input:not([type=radio]){flex:1;min-width:112px}
+.stack,.stack label:not(.check),.lesson-list{display:grid;gap:12px;min-width:0;grid-template-columns:minmax(0,1fr)}
+.stack label:not(.check){gap:6px}
+.stack button{justify-self:start}
+.lab textarea{padding:14px;border-radius:10px;border:1px solid #cbdacd;background:#f8fbf7;font:inherit;font-size:14px;width:100%;resize:vertical;color:inherit}
+.lab select,.lab input,.filters select{max-width:100%;min-width:0}
+.lab select{white-space:nowrap;text-overflow:ellipsis}
+.lab fieldset{min-width:0;border:1px solid #d7e4d9;padding:16px;border-radius:12px;margin:16px 0}
+.lab legend{padding-inline:6px;font-weight:600;max-width:100%}
+.quiz label{display:block;padding:5px;border-radius:8px;cursor:pointer}
+.quiz label:has(input:checked){background:#e4f2d9}
+.lab input[type=radio],.lab input[type=checkbox]{accent-color:#246d53}
+.lab .switches{margin:15px 0;gap:6px}
+.lab .switches button{border-radius:25px;padding:9px 15px;font-weight:600}
+.lab .switches button[aria-pressed=true],.lab .month button[aria-pressed=true]{background:#194c40;color:#fff}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.stats>div{padding:18px 16px;border-radius:16px;background:#edf2e5;color:#35584a;font-size:13px}
+.stats>div:first-child{background:#14473d;color:white}
+.stats>div:last-child{background:#f8eada;color:#79452b}
+.stats b{font:700 clamp(16px,1.7vw,28px)/1.3 Manrope,sans-serif;display:block;letter-spacing:-.6px;margin-bottom:8px}
+.lab .pathstep,.lesson-list button:not([class]){width:100%;display:flex;align-items:center;gap:18px;text-align:start;padding:16px 6px;background:none;border:0;border-bottom:1px solid #e5eae4;border-radius:0;color:inherit}
+.lab .pathstep span:first-of-type,.lesson-list button>span{flex:1}
+.lab .pathstep b,.reward{padding:9px 12px;border-radius:12px;background:#e4efdd;color:#245340}
+.lab .pathstep:hover,.lab .lesson-list button:hover{background:#f4f7f1}
+.lab .pathstep progress{max-width:18%;margin:0}
+.lab .pathstep strong,.lab .lesson-list strong{font-size:15px}
+.lesson-list img{width:100px;aspect-ratio:16/9;object-fit:cover;border-radius:8px}
+.reward{display:inline-block;background:#fff0d3;color:#8e540a;margin:5px;font-size:14px}
+.lab .tint,.tint{background:#eff5eb;border-radius:12px;padding:15px;margin:12px 0;line-height:1.65;white-space:pre-line}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.month{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;text-align:center}
+.lab .month button{padding:10px 0;border:0;background:#f2f7ef;white-space:nowrap}
+.month small{padding:12px 0}
+.matrix{overflow:auto;max-width:100%}
+.matrix td,.matrix th{font-size:11px;white-space:nowrap;text-align:left;padding:2px}
+.lab .matrix button{border-radius:5px;text-align:center;width:100%;border:none}
+.resource-card{align-self:stretch;display:flex;flex-direction:column}
+.resource-card>.cover,.resource-card>.card-body{width:100%}
+.card-body p.why{min-height:auto}
+.admin-tabs{flex-wrap:wrap}
+html[dir=rtl] main{margin-left:0;margin-right:230px}
+html[dir=rtl] .welcome main{margin-right:46%}
+html[dir=rtl] .app aside{right:0}
+html[dir=rtl] .resource-card,html[dir=rtl] .nav-item{text-align:right}
+html[dir=rtl] *{letter-spacing:normal}
+html[data-mode=dark]{background:#121815;filter:invert(.9) hue-rotate(180deg)}
+html[data-mode=dark] body{background:#fafbf8;min-height:100vh}
+html[data-mode=dark] :is(img,video,iframe,canvas,object,embed){filter:hue-rotate(180deg) invert(1)}
+@media(max-width:1000px){.stats{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}.app:not(.welcome) aside{padding:12px}.lab .pathstep{gap:8px}}
+@media(max-width:900px){html[dir=rtl] .app main{margin:0}.app:not(.welcome) .learner-nav{display:flex;flex-wrap:nowrap;overflow-x:auto;max-width:100%;padding:5px 0}.app:not(.welcome) .learner-nav button{white-space:nowrap;flex-shrink:0}.preferences{padding-top:8px}.app .header-user{flex-wrap:wrap}}
+@media(max-width:520px){.lesson-list img{width:66px}.lab .lesson-list button{gap:10px}.sheet .flexline input{width:100%}.lab .pathstep progress{display:none}.preferences+header{height:auto}.lab .switches{gap:4px}.lab .switches button{font-size:12px;padding:8px 10px}}
+
+
+.app .learner-nav button.nav-item.active,.app .learner-nav button.nav-item.active:hover{color:#fff;background:#154e41}
+.app .learner-nav button.nav-item:not(.active):hover{color:#183b35;background:#dbe8d7}
+.app:not(.welcome) .nav-label{margin:25px 0 0}
+.app .lab .lesson-list button{color:inherit}
+.lab button:focus-visible,summary:focus-visible{outline:3px solid #d28a32;outline-offset:3px}
+.lab .pathstep strong{flex:1}
+.app .lab .pathstep>span:last-child{flex:none}
+.lab .quiz fieldset label{padding:7px 10px}
+.app .lesson-list button{border-radius:12px;padding-inline:9px}
+.app .lab .sheet summary{line-height:1.6}
+.app .filters{flex-wrap:wrap}
+.app .filters input{flex-basis:180px}
+.app .filters select{max-width:280px}
+.app .hero p{max-width:58%}
+.app .hero h1{font-size:clamp(28px,3.1vw,44px)}
+.app .hero-badge{right:4%;top:20%}
+.app .learner-nav{gap:3px}
+.app .learner-nav button.nav-item{padding:11px 10px}
+.app .stats>div{font-weight:500}
+html[dir=rtl] .app .hero-badge{left:4%;right:auto}
+html[dir=rtl] .app .lab .pathstep{text-align:right}
+html[dir=rtl] .app .learner-nav button.nav-item{direction:rtl}
+html[dir=rtl] .app{font-family:Tahoma,Arial,sans-serif}
+html[data-mode=dark] .app .learner-nav button.nav-item.active{background:#194c40;color:white}
+@media(max-width:1100px){.app .hero p{max-width:100%}}
+@media(max-width:900px){.app:not(.welcome) aside{padding:10px 14px 3px}.app .filters select{max-width:100%}.app .learner-nav button.nav-item{padding:9px}.labtop h1{margin-bottom:0}}
+

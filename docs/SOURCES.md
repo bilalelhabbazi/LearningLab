@@ -1,0 +1,28 @@
+# Playlists du catalogue initial
+
+- [Algèbre linéaire](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab) · 3Blue1Brown · EN · 16 vidéos
+- [Calcul différentiel et intégral](https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr) · 3Blue1Brown · EN · 12 vidéos
+- [Comprendre les réseaux de neurones](https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi) · 3Blue1Brown · EN · 10 vidéos
+- [PyTorch et descente de gradient](https://www.youtube.com/playlist?list=PLWKjhJtqVAbm5dir5TLEy2aZQMG7cHEZp) · freeCodeCamp.org · EN · 4 vidéos
+- [Premiers programmes en Python](https://www.youtube.com/playlist?list=PLWKjhJtqVAbkmRvnFmOd4KhDdlK1oIq23) · freeCodeCamp.org · EN · 14 vidéos
+- [Analyse de données en Python](https://www.youtube.com/playlist?list=PLWKjhJtqVAblvI1i46ScbKV2jH1gdL7VQ) · freeCodeCamp.org · EN · 6 vidéos
+- [Algorithmes appliqués](https://www.youtube.com/playlist?list=PLjwdMgw5TTLUARYGj5EMsNpgEB3ViRdNQ) · Grafikart · FR · 3 vidéos
+- [CSS moderne](https://www.youtube.com/playlist?list=PLjwdMgw5TTLXm09oSn-bmq08Yho7QS9fD) · Grafikart · FR · 25 vidéos
+- [Vue.js 3](https://www.youtube.com/playlist?list=PLjwdMgw5TTLVQgowwmhNCpXfHMfM9Jove) · Grafikart · FR · 20 vidéos
+- [HTML et structure des pages](https://www.youtube.com/playlist?list=PLjwdMgw5TTLVGkLwBND6p_MwQskDC5-DY) · Grafikart · FR · 17 vidéos
+- [React et composants](https://www.youtube.com/playlist?list=PLjwdMgw5TTLUEOKPg5Z5TgwAOeWkjGL69) · Grafikart · FR · 26 vidéos
+- [SQL et bases relationnelles](https://www.youtube.com/playlist?list=PLjwdMgw5TTLXXpRlzDZq7d8iS6YXgnslt) · Grafikart · FR · 32 vidéos
+- [JavaScript moderne](https://www.youtube.com/playlist?list=PLjwdMgw5TTLXgsTQE_1PpRkC_yX47ZcGV) · Grafikart · FR · 46 vidéos
+- [TypeScript](https://www.youtube.com/playlist?list=PLjwdMgw5TTLX1tQ1qDNHTsy_lrkCt4VW3) · Grafikart · FR · 16 vidéos
+- [Développement PHP](https://www.youtube.com/playlist?list=PLjwdMgw5TTLVDv-ceONHM_C19dPW1MAMD) · Grafikart · FR · 63 vidéos
+- [Deep learning en Python](https://www.youtube.com/playlist?list=PLO_fdPEVlfKoanjvTJbIbd9V5d9Pzp8Rw) · Machine Learnia · FR · 10 vidéos
+- [Modèles avec scikit-learn](https://www.youtube.com/playlist?list=PLO_fdPEVlfKoHQ3Ua2NtDL4nmynQC8YiS) · Machine Learnia · FR · 11 vidéos
+- [Python pour le machine learning](https://www.youtube.com/playlist?list=PLO_fdPEVlfKqMDNmCFzQISI2H_nJcEDJq) · Machine Learnia · FR · 24 vidéos
+- [Fondamentaux du machine learning](https://www.youtube.com/playlist?list=PLO_fdPEVlfKqUF5BPKjGSh7aV9aBshrpY) · Machine Learnia · FR · 10 vidéos
+- [Maximum de vraisemblance](https://www.youtube.com/playlist?list=PLblh5JKOoLUJi29IizTBupf0Yrn1l6ntB) · StatQuest · EN · 5 vidéos
+- [XGBoost](https://www.youtube.com/playlist?list=PLblh5JKOoLULU0irPgs1SnKO6wqVjKUsQ) · StatQuest · EN · 5 vidéos
+- [Machines à vecteurs de support](https://www.youtube.com/playlist?list=PLblh5JKOoLUL3IJ4-yor0HzkqDQ3JmJkc) · StatQuest · EN · 4 vidéos
+- [Gradient boosting](https://www.youtube.com/playlist?list=PLblh5JKOoLUJjeXUvUE0maghNuY2_5fY6) · StatQuest · EN · 4 vidéos
+- [Bases des statistiques](https://www.youtube.com/playlist?list=PLblh5JKOoLUK0FLuzwntyYI10UQFUhsY9) · StatQuest · EN · 55 vidéos
+- [HTML en arabe](https://www.youtube.com/playlist?list=PLDoPjvoNmBAw_t_XWUFbBX-c9MafPk9ji) · Elzero Web School · AR · 37 vidéos
+- [CSS en arabe](https://www.youtube.com/playlist?list=PLDoPjvoNmBAzjsz06gkzlSrlev53MGIKe) · Elzero Web School · AR · 88 vidéos

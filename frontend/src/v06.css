@@ -1,0 +1,52 @@
+.learner-nav{display:flex;flex-direction:column;gap:6px;margin-top:12px}.learner-nav .nav-item{margin-top:0;border:0;text-align:left;background:transparent;color:inherit;cursor:pointer}.learner-nav .nav-item.active,.learner-nav .nav-item:hover{background:#e1eadb}
+.header-user{display:flex;align-items:center;gap:8px}
+.stars{display:inline-flex;gap:2px;vertical-align:middle}.stars button{border:0;background:transparent;padding:0 2px;color:#d0d6c8;line-height:1;cursor:pointer}.stars button.on,.stars span.on{color:#d69147}.stars.readonly span{color:#d0d6c8;line-height:1}.stars.readonly span.on{color:#d69147}
+.pdf-frame{width:100%;height:78vh;min-height:520px;border:1px solid #dce3d7;border-radius:9px;background:#f3f6ee}.pdf-loading{padding:40px;text-align:center;background:#f3f6ee;border-radius:9px}
+.youtube-frame{position:relative;width:100%;aspect-ratio:16/9;max-height:520px;background:#15271f;border-radius:9px;overflow:hidden}.youtube-frame iframe,.youtube-frame>div{position:absolute;inset:0;width:100%;height:100%}
+.passages-title{font-size:13px;margin:6px 0}.passages{margin-bottom:12px}.passage-track{position:relative;height:16px;background:#eef2e8;border-radius:8px;cursor:pointer;overflow:hidden}.passage-track .seen{position:absolute;top:0;bottom:0;background:#66865b;opacity:.85}.passage-track .cursor{position:absolute;top:-2px;bottom:-2px;width:3px;background:#d69147}.passage-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.passage-list button{border:1px solid #dce3d7;background:#fafbf8;border-radius:6px;padding:4px 8px;font-size:11px;color:#34644e}
+.cover.youtube{background:radial-gradient(ellipse at 80% 90%,#e5b4a6,transparent 60%),#efdcd5}.cover.course{background:radial-gradient(ellipse at 20% 20%,#c9d8e6,transparent 60%),#dfe7ee}.cover .consumed{position:absolute;left:12px;top:12px;font-style:normal;font-size:10px;background:#194c40;color:white;padding:4px 8px;border-radius:4px}
+.why{font-size:11px!important;min-height:0!important;color:#34644e!important;background:#eef4e7;padding:6px 8px;border-radius:5px}
+.chip{display:inline-block;background:#faf1e7;color:#8a5a26;border-radius:4px;padding:2px 7px;margin-right:8px;font-size:10px}
+.confidence{display:flex;align-items:center;gap:12px;font-size:12px;margin:-6px 0 16px}.confidence progress{max-width:200px}
+.course-head{padding:26px;background:#e9efdf;border-radius:14px;margin:18px 0 26px}.course-head h1{font-family:Manrope,sans-serif;font-size:32px;margin:10px 0}.course-head p{color:#5f705f;line-height:1.7}
+.stats.stats-wide{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))!important}.stats.stats-wide strong{font-size:28px}
+.dashboard-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.dashboard-grid .detail{margin:0}@media(max-width:1100px){.dashboard-grid{grid-template-columns:1fr}}
+.chart{margin:10px 0}.chart svg{width:100%;height:auto}.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:11px;color:#55695a;margin-top:4px}.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.bar-chart{display:grid;gap:7px}.bar-row{display:grid;grid-template-columns:minmax(90px,38%) 1fr 64px;gap:10px;align-items:center;font-size:12px}.bar-label{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bar-track{height:14px;background:#f0f3eb;border-radius:4px;overflow:hidden}.bar{display:block;height:100%;border-radius:4px}.bar-value{text-align:right;color:#55695a}
+.segment-list{padding:0;list-style:none;margin:0}.segment-list li{display:grid;grid-template-columns:1fr auto auto;gap:12px;padding:9px 0;border-bottom:1px solid #edf0e8;font-size:12px}.segment-list code{color:#55695a}
+.evaluation td.best{font-weight:700;color:#1d513d;background:#eaf3e2}.evaluation td.wrap{white-space:normal;min-width:220px}
+@media(max-width:800px){.cards{grid-template-columns:1fr 1fr}.filters{flex-wrap:wrap}}
+.feedback>span{margin-left:0}.feedback .stars button{border:0;background:transparent;padding:0 2px;color:#d0d6c8}.feedback .stars button.on{color:#d69147}.feedback .favorite-toggle{margin-right:18px}
+.resource-detail>.text-button{display:block;margin-bottom:8px;padding-left:0}
+.chart svg{max-height:340px}
+.welcome aside{width:46%;background:#103e35;color:#fff;padding:5vh 5vw;overflow:auto}
+.welcome .brand>span{background:#d3f6b3;color:#103e35}
+.welcome .aside-note,.welcome .nav-label,.welcome .version,.welcome header{display:none}
+.welcome main{margin-left:46%;min-height:100vh;display:flex;flex-direction:column;justify-content:center}
+.welcome-art{margin:auto 0;padding-top:35px}
+.welcome-art span{color:#c7efab;font-size:11px;letter-spacing:2px}
+.welcome-art h2{font-size:clamp(36px,4vw,74px);line-height:1.1;letter-spacing:-.045em;margin:20px 0}
+.welcome-art svg{width:100%;height:36vh;min-height:180px}
+.welcome-art p{font-size:17px;line-height:1.6;color:#e0eedf;max-width:385px}
+.welcome .login{width:100%;max-width:430px;margin:40px auto}
+.login h1{margin:16px 0}.login input,.login button{padding:15px}.login .privacy{color:#54645a}
+.login button:hover{background:#236959}
+@media(max-width:900px){
+.app aside{display:flex;position:static;width:100%;height:auto;padding:14px 16px;gap:10px}
+.app .brand{font-size:18px;justify-content:start}.app .brand>span{font-size:20px}
+.app .nav-label,.app .aside-note,.app .version,.welcome-art{display:none}
+.app .learner-nav{flex-direction:row;flex-wrap:wrap;margin:0;gap:3px}
+.app .nav-item{display:block;padding:9px;font-size:13px}
+.app main{margin:0;min-height:auto}.app header{height:auto;min-height:62px;flex-wrap:wrap}
+.algorithm select,.algorithm{max-width:100%}.app .section-heading{flex-wrap:wrap}
+}
+.cover>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cover:has(img){height:auto;aspect-ratio:16/9}
+.cover>img+span{position:relative;background:#102b27c9;color:white;font-size:16px;width:42px;height:42px}
+.cover>img~small{background:#102b27ed;color:white}
+.pager{margin:25px auto;display:flex;align-items:center;justify-content:center;gap:20px}
+.filters select{max-width:28%;min-width:0}.filters input{min-width:100px}
+.yt-import form,.yt-import label{display:grid;gap:10px}.yt-import form{max-width:610px;gap:18px}
+.yt-import p{line-height:1.65}.yt-import input,.yt-import select{min-width:0;width:100%}
+@media(max-width:1050px){.filters{flex-wrap:wrap}.filters select{max-width:100%;flex:1 1 150px}}
+@media(max-width:520px){.filters select{flex:auto}}
